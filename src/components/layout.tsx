@@ -240,11 +240,6 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
     </head>
     <body class="antialiased bg-gray-50">
         
-        <!-- Hanging Tag 1: Autonomous Status -->
-            <div class="bg-gradient-to-br from-[#B0CB1F] to-green-600 text-white px-4 py-6 rounded-l-2xl shadow-2xl">
-                <span class="font-extrabold text-sm uppercase tracking-widest" style="writing-mode: vertical-rl; text-orientation: mixed; letter-spacing: 0.2em;">AUTONOMOUS</span>
-            </div>
-        
         <!-- Hanging Tag 2: Brochure -->
         <div class="fixed top-[36%] right-0 z-50 swing" style="animation-delay: 0.3s;">
             <a href="https://main.snsgroups.com/brochure/" target="_blank" class="bg-gradient-to-br from-red-600 to-pink-600 hover:from-red-700 hover:to-pink-700 text-white px-4 py-8 rounded-l-2xl shadow-2xl flex flex-col items-center space-y-3 group transition-all">
@@ -306,7 +301,7 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
                         <!-- Beyond Academics Dropdown -->
                         <div class="relative group">
                             <button class="${['sports-clubs', 'innovation', 'events', 'success-stories'].includes(activePage) ? 'text-[#B0CB1F] font-bold' : 'text-gray-700 hover:text-[#B0CB1F]'} font-medium flex items-center">
-                                Student Life <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                                Beyond Academics <i class="fas fa-chevron-down ml-1 text-xs"></i>
                             </button>
                             <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg py-2 w-56 mt-0 z-50">
                                 <a href="/sports-clubs" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Sports & Clubs</a>
@@ -375,7 +370,7 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
                     <!-- Beyond Academics -->
                     <div>
                         <button class="w-full text-left text-gray-700 hover:text-[#B0CB1F] font-medium py-2 flex justify-between items-center" onclick="document.getElementById('mobile-beyond').classList.toggle('hidden')">
-                            Student Life <i class="fas fa-chevron-down"></i>
+                            Beyond Academics <i class="fas fa-chevron-down"></i>
                         </button>
                         <div id="mobile-beyond" class="hidden pl-4 space-y-2 mt-2">
                             <a href="/sports-clubs" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Sports & Clubs</a>

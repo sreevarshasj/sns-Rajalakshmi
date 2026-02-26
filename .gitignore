@@ -31,3 +31,7 @@ logs/
 *.zip
 .vercel
 .env*.local
+
+# System files
+.DS_Store
+**/.DS_Store
