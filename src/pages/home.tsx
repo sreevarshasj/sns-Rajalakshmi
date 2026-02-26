@@ -13,11 +13,6 @@ export const HomePage = () => {
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div>
-                    <div class="inline-flex items-center bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-2 mb-6">
-                        <i class="fas fa-medal text-[#B0CB1F] mr-2"></i>
-                        <span class="text-sm font-semibold tracking-wide uppercase">Autonomous Institution | Re-accredited by NAAC with 'A' Grade</span>
-                    </div>
-                    
                     <h1 class="text-3xl lg:text-5xl font-extrabold mb-6 leading-tight font-display">
                         Empowering <br/>
                         <span class="text-[#B0CB1F]">Excellence</span>
