@@ -1,0 +1,171 @@
+{
+  "ug": [
+    {
+      "slug": "bsc-computer-science",
+      "title": "B.Sc Computer Science",
+      "tagline": "Learn programming, algorithms and system design.",
+      "image": "/static/images/ug-cs.jpg",
+      "description": "A modern undergraduate programme that introduces students to core areas of computer science including programming, data structures, networking and software engineering.",
+      "syllabus": [
+        "Programming Fundamentals",
+        "Data Structures & Algorithms",
+        "Database Management",
+        "Operating Systems",
+        "Web Technologies",
+        "Final Year Project"
+      ],
+      "careers": [
+        { "name": "Software Developer", "desc": "Build and maintain web/mobile applications at tech firms." },
+        { "name": "Data Analyst", "desc": "Interpret complex data sets to aid business decisions." },
+        { "name": "Cyber Security Analyst", "desc": "Protect organisations from cyber threats." },
+        { "name": "Cloud Engineer", "desc": "Deploy and manage cloud infrastructure." },
+        { "name": "Government Jobs", "desc": "Eligibility for IT officer roles in public sector." },
+        { "name": "Higher Studies (M.Sc/PhD)", "desc": "Pursue advanced degrees in specialised areas." }
+      ],
+      "eligibility": "10+2 with Mathematics or Computer Science.",
+      "duration": "3 years (6 semesters)",
+      "accreditation": "Affiliated to Bharathiar University, approved by UGC."
+    },
+    {
+      "slug": "bca",
+      "title": "BCA",
+      "tagline": "A comprehensive degree in application development.",
+      "image": "/static/images/ug-bca.jpg",
+      "description": "Bachelor of Computer Applications focuses on software development, database management and networking. Ideal for students aiming for careers in IT and software engineering.",
+      "syllabus": [
+        "Introduction to Programming",
+        "Object Oriented Programming",
+        "Web Development",
+        "Database Systems",
+        "Mobile App Development",
+        "Final Year Project"
+      ],
+      "careers": [
+        { "name": "Application Developer", "desc": "Develop enterprise applications and mobile apps." },
+        { "name": "System Administrator", "desc": "Manage and configure organisational IT systems." },
+        { "name": "Quality Assurance Engineer", "desc": "Ensure software quality through testing." },
+        { "name": "Database Administrator", "desc": "Handle database setup and maintenance." },
+        { "name": "Government Jobs", "desc": "Qualifies for clerical and technical roles." },
+        { "name": "Higher Studies (MCA)", "desc": "Advance into postgraduate computer applications." }
+      ],
+      "eligibility": "10+2 with Mathematics.",
+      "duration": "3 years (6 semesters)",
+      "accreditation": "Affiliated to Bharathiar University."
+    }
+  ],
+  "pg": [
+    {
+      "slug": "msc-computer-science",
+      "title": "M.Sc Computer Science",
+      "tagline": "Deep dive into algorithms, AI, and research.",
+      "image": "/static/images/pg-cs.jpg",
+      "description": "A two‑year postgraduate programme emphasising research and advanced topics such as machine learning, distributed systems and high‑performance computing.",
+      "syllabus": [
+        "Advanced Data Structures",
+        "Machine Learning",
+        "Cloud Computing",
+        "Research Methodology",
+        "Elective Specialisations",
+        "Dissertation Project"
+      ],
+      "careers": [
+        { "name": "Data Scientist", "desc": "Design models and analyse large datasets." },
+        { "name": "Research Analyst", "desc": "Work on cutting‑edge computing research." },
+        { "name": "AI/ML Engineer", "desc": "Build intelligent applications and systems." },
+        { "name": "Cloud Architect", "desc": "Design cloud‑native solutions." },
+        { "name": "Government Jobs", "desc": "Opportunities in defence and public sector IT." },
+        { "name": "PhD", "desc": "Proceed to doctoral studies in premier institutes." }
+      ],
+      "eligibility": "Bachelor's degree in CS or related field.",
+      "duration": "2 years (4 semesters)",
+      "accreditation": "Affiliated to Bharathiar University."
+    }
+  ],
+  "mphil": [
+    {
+      "slug": "mphil-computer-science",
+      "title": "M.Phil Computer Science",
+      "tagline": "Advanced research programme focusing on AI, Data Science, and Computational Research.",
+      "image": "/static/images/mphil-cs.jpg",
+      "description": "Prepares students for PhD and academic careers.",
+      "syllabus": ["Research Methods", "Thesis Work"],
+      "careers": [
+        { "name": "Academic Researcher", "desc": "Pursue research projects in universities." },
+        { "name": "Ph.D. Candidate", "desc": "Continue towards doctoral studies." }
+      ],
+      "eligibility": "Master's degree in related discipline.",
+      "duration": "1–2 years (as per university regulations)",
+      "accreditation": "Recognised research centre of Bharathiar University."
+    },
+    {
+      "slug": "mphil-management",
+      "title": "M.Phil Management",
+      "tagline": "In-depth studies in organisational behaviour and strategy.",
+      "image": "/static/images/mphil-management.jpg",
+      "description": "Advanced research programme focusing on management theory and applied projects.",
+      "syllabus": ["Research Methods", "Thesis Work"],
+      "careers": [
+        { "name": "Management Researcher", "desc": "Conduct academic or industry research." }
+      ],
+      "eligibility": "MBA or equivalent.",
+      "duration": "1–2 years",
+      "accreditation": "Recognised research centre of Bharathiar University."
+    },
+    {
+      "slug": "mphil-commerce",
+      "title": "M.Phil Commerce",
+      "tagline": "Advanced research programme focusing on finance and accounting.",
+      "image": "/static/images/mphil-commerce.jpg",
+      "description": "Programme designed for research in commerce and allied areas.",
+      "syllabus": ["Research Methods", "Thesis Work"],
+      "careers": [
+        { "name": "Commerce Researcher", "desc": "Work on quantitative finance studies." }
+      ],
+      "eligibility": "M.Com or equivalent.",
+      "duration": "1–2 years",
+      "accreditation": "Recognised research centre of Bharathiar University."
+    },
+    {
+      "slug": "mphil-tamil",
+      "title": "M.Phil Tamil",
+      "tagline": "Advanced research programme focusing on Tamil literature and linguistics.",
+      "image": "/static/images/mphil-tamil.jpg",
+      "description": "Prepares scholars for academic careers in Tamil studies.",
+      "syllabus": ["Research Methods", "Thesis Work"],
+      "careers": [
+        { "name": "Language Researcher", "desc": "Work in academia or cultural organisations." }
+      ],
+      "eligibility": "MA Tamil or equivalent.",
+      "duration": "1–2 years",
+      "accreditation": "Recognised research centre of Bharathiar University."
+    },
+    {
+      "slug": "mphil-english",
+      "title": "M.Phil English",
+      "tagline": "Advanced research programme focusing on English literature and linguistics.",
+      "image": "/static/images/mphil-english.jpg",
+      "description": "Prepares scholars for doctoral studies and academic teaching.",
+      "syllabus": ["Research Methods", "Thesis Work"],
+      "careers": [
+        { "name": "Literary Researcher", "desc": "Contribute to literary criticism and scholarship." }
+      ],
+      "eligibility": "MA English or equivalent.",
+      "duration": "1–2 years",
+      "accreditation": "Recognised research centre of Bharathiar University."
+    },
+    {
+      "slug": "mphil-library-science",
+      "title": "M.Phil Library Science",
+      "tagline": "Advanced research programme focusing on information science and libraries.",
+      "image": "/static/images/mphil-library.jpg",
+      "description": "Equips students for research and leadership roles in library and information sectors.",
+      "syllabus": ["Research Methods", "Thesis Work"],
+      "careers": [
+        { "name": "Information Scientist", "desc": "Work in archives, libraries, and information centres." }
+      ],
+      "eligibility": "MLIS or equivalent.",
+      "duration": "1–2 years",
+      "accreditation": "Recognised research centre of Bharathiar University."
+    }
+  ]
+}

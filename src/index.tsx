@@ -3,6 +3,8 @@ import { cors } from 'hono/cors'
 import { Layout } from './components/layout'
 import { HomePage } from './pages/home'
 import { UGPage, PGPage, ResearchPage } from './pages/academics'
+import { CourseDetail } from './components/course-detail'
+import courses from './data/courses.json'
 import { FacilitiesPage } from './pages/facilities'
 import { InnovationPage, AboutPage, ContactPage, AdmissionsPage } from './pages/remaining'
 import { MandatoryDisclosurePage } from './pages/mandatory-disclosure'
@@ -40,13 +42,36 @@ app.get('/', (c: Context) => {
 app.get('/programmes/ug.html', (c: Context) => {
     return c.html(Layout(UGPage(), 'Undergraduate Programmes', 'programmes-ug'))
 })
+app.get('/programmes/ug', (c: Context) => {
+    return c.html(Layout(UGPage(), 'Undergraduate Programmes', 'programmes-ug'))
+})
 
 app.get('/programmes/pg.html', (c: Context) => {
+    return c.html(Layout(PGPage(), 'Postgraduate Programmes', 'programmes-pg'))
+})
+app.get('/programmes/pg', (c: Context) => {
     return c.html(Layout(PGPage(), 'Postgraduate Programmes', 'programmes-pg'))
 })
 
 app.get('/programmes/research.html', (c: Context) => {
     return c.html(Layout(ResearchPage(), 'Research Programmes', 'programmes-research'))
+})
+app.get('/programmes/research', (c: Context) => {
+    return c.html(Layout(ResearchPage(), 'Research Programmes', 'programmes-research'))
+})
+
+// Dynamic course detail pages for UG/PG/M.Phil
+app.get('/programmes/:category/:slug', (c: Context) => {
+    const category = c.req.param('category')
+    const slug = c.req.param('slug')
+    const list: any[] | undefined = (courses as any)[category]
+    const course = list?.find((x) => x.slug === slug)
+    if (!course) {
+        return c.html(Layout('<h1 class="text-center mt-32">Course not found</h1>', 'Not Found', `programmes-${category}`), 404)
+    }
+    return c.html(
+        Layout(CourseDetail(course), course.title, `programmes-${category}`, course.tagline),
+    )
 })
 
 // Redirect old academic paths to new programme paths

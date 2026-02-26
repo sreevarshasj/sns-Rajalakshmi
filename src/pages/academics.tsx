@@ -1,5 +1,6 @@
 
 import { PageHeader } from '../components/page-header'
+import coursesData from '../data/courses.json'
 
 export const UGPage = () => {
     return `
@@ -10,62 +11,24 @@ export const UGPage = () => {
         'Programmes / UG'
     )}
 
-    <!-- Programs Grid -->
+    <!-- Programs Grid (generated from data) -->
     <section class="py-24 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-bold text-gray-900 mb-6">Our UG Departments</h2>
                 <p class="text-xl text-gray-600 max-w-2xl mx-auto">Innovative curriculum with Design Thinking at the core.</p>
             </div>
-            
+
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
-                <!-- Commerce -->
-                <div class="bg-white rounded-2xl p-8 shadow-lg hover:-translate-y-1 transition duration-300">
-                    <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-6">
-                        <i class="fas fa-calculator text-3xl text-green-600"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Commerce</h3>
-                    <p class="text-gray-600 mb-6 leading-relaxed text-sm">
-                        B.Com (General, Computer Applications, Professional Accounting, Finance, Banking & Insurance).
-                    </p>
-                    <ul class="space-y-3 text-sm text-gray-500">
-                        <li class="flex items-center"><i class="fas fa-check text-[#B0CB1F] mr-2"></i>Tally & GST Certification</li>
-                        <li class="flex items-center"><i class="fas fa-check text-[#B0CB1F] mr-2"></i>CA/CS Foundation Coaching</li>
-                        <li class="flex items-center"><i class="fas fa-check text-[#B0CB1F] mr-2"></i>Industry Internship</li>
-                    </ul>
-                </div>
-
-                <!-- Management -->
-                <div class="bg-white rounded-2xl p-8 shadow-lg hover:-translate-y-1 transition duration-300">
-                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
-                        <i class="fas fa-briefcase text-3xl text-blue-600"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Management</h3>
-                    <p class="text-gray-600 mb-6 leading-relaxed text-sm">
-                        BBA (Computer Applications, Logistics, Digital Marketing).
-                    </p>
-                    <ul class="space-y-3 text-sm text-gray-500">
-                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>Entrepreneurship Cells</li>
-                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>Leadership Workshops</li>
-                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>Strategic Management</li>
-                    </ul>
-                </div>
-
-                <!-- Science & CS -->
-                <div class="bg-white rounded-2xl p-8 shadow-lg hover:-translate-y-1 transition duration-300">
-                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6">
-                        <i class="fas fa-code text-3xl text-purple-600"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Computer Science</h3>
-                    <p class="text-gray-600 mb-6 leading-relaxed text-sm">
-                        B.Sc Computer Science, BCA, B.Sc Information Technology.
-                    </p>
-                    <ul class="space-y-3 text-sm text-gray-500">
-                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>Cloud & Cyber Security</li>
-                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>AI & Data Science Labs</li>
-                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>Full Stack Development</li>
-                    </ul>
-                </div>
+                ${coursesData.ug.map((course: any) => `
+                    <a href="/programmes/ug/${course.slug}" class="bg-white rounded-2xl p-8 shadow-lg card-hover hover:-translate-y-1 transition duration-300">
+                        <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-book-open text-3xl text-green-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">${course.title}</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed text-sm">${course.tagline}</p>
+                    </a>
+                `).join('')}
             </div>
         </div>
     </section>
@@ -161,48 +124,24 @@ export const PGPage = () => {
         'Programmes / PG'
     )}
 
-    <!-- Programs Grid -->
+    <!-- Programs Grid (generated from data) -->
     <section class="py-24 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-bold text-gray-900 mb-6">Specialized PG Degrees</h2>
                 <p class="text-xl text-gray-600 max-w-2xl mx-auto">Elevate your career with research-oriented PG programs.</p>
             </div>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <!-- Management & Analytics -->
-                <div class="bg-white rounded-2xl p-10 shadow-lg hover:-translate-y-1 transition duration-300">
-                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
-                        <i class="fas fa-chart-line text-3xl text-blue-600"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Management & Financial Studies</h3>
-                    <p class="text-gray-600 mb-6 leading-relaxed">
-                        M.Com (International Business, Finance), MBA (Affiliated pathways). Focus on case studies and industry consulting.
-                    </p>
-                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-gray-500">
-                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>Global Case Studies</li>
-                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>Executive Seminars</li>
-                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>Consultancy Projects</li>
-                        <li class="flex items-center"><i class="fas fa-check text-blue-500 mr-2"></i>Advanced Analytics</li>
-                    </ul>
-                </div>
 
-                <!-- Computer Science & AI -->
-                <div class="bg-white rounded-2xl p-10 shadow-lg hover:-translate-y-1 transition duration-300">
-                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6">
-                        <i class="fas fa-rocket text-3xl text-purple-600"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4">CS, IT & Mathematics</h3>
-                    <p class="text-gray-600 mb-6 leading-relaxed">
-                        M.Sc Computer Science, M.Sc Information Technology, M.Sc Data Science.
-                    </p>
-                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-gray-500">
-                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>Machine Learning Labs</li>
-                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>Publication Support</li>
-                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>Industry Certification</li>
-                        <li class="flex items-center"><i class="fas fa-check text-purple-500 mr-2"></i>Advanced Cryptography</li>
-                    </ul>
-                </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                ${coursesData.pg.map((course: any) => `
+                    <a href="/programmes/pg/${course.slug}" class="bg-white rounded-2xl p-10 shadow-lg card-hover hover:-translate-y-1 transition duration-300">
+                        <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-book-open text-3xl text-purple-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">${course.title}</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">${course.tagline}</p>
+                    </a>
+                `).join('')}
             </div>
         </div>
     </section>
@@ -323,6 +262,25 @@ export const ResearchPage = () => {
                     <div class="text-5xl font-extrabold text-[#B0CB1F] mb-2">10+</div>
                     <div class="text-gray-600 font-bold uppercase text-xs tracking-widest">Ongoing Grants</div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- M.Phil Courses -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">M.Phil Programmes</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Short research-focused courses with academic depth.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                ${coursesData.mphil.map((course: any) => `
+                    <a href="/programmes/mphil/${course.slug}" class="block bg-white rounded-2xl p-6 shadow-lg card-hover hover:-translate-y-1 transition duration-300">
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-900">${course.title}</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-2">${course.description}</p>
+                        <p class="text-xs text-gray-500">${course.tagline}</p>
+                    </a>
+                `).join('')}
             </div>
         </div>
     </section>

@@ -1,7 +1,8 @@
 import { PageHeader } from './page-header'
 
 // Layout component with navigation and footer
-export const Layout = (content: string, title: string, activePage: string = 'home') => {
+export const Layout = (content: string, title: string, activePage: string = 'home', metaDescription?: string) => {
+    const description = metaDescription || 'Empowering students with industry-ready skills and academic excellence at Dr. SNS Rajalakshmi College of Arts and Science.';
     return `
     <!DOCTYPE html>
     <html lang="en">
@@ -9,7 +10,7 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>${title} | Dr. SNS Rajalakshmi College of Arts and Science</title>
-        <meta name="description" content="Empowering students with industry-ready skills and academic excellence at Dr. SNS Rajalakshmi College of Arts and Science.">
+        <meta name="description" content="${description}">
         
         <!-- Tailwind CSS -->
         <script src="https://cdn.tailwindcss.com"></script>
@@ -280,9 +281,9 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
                                 Programmes <i class="fas fa-chevron-down ml-1 text-xs"></i>
                             </button>
                             <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg py-2 w-64 mt-0 z-50">
-                                <a href="/programmes/ug.html" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Undergraduate (UG)</a>
-                                <a href="/programmes/pg.html" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Postgraduate (PG)</a>
-                                <a href="/programmes/research.html" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Research (M.Phil/Ph.D)</a>
+                                <a href="/programmes/ug" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Undergraduate (UG)</a>
+                                <a href="/programmes/pg" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Postgraduate (PG)</a>
+                                <a href="/programmes/research" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Research (M.Phil/Ph.D)</a>
                                 <div class="border-t my-2"></div>
                                 <a href="/stanford-pathway" class="block px-4 py-2 hover:bg-green-50 text-gray-700 font-semibold">
                                     <i class="fas fa-university text-[#B0CB1F] mr-2"></i>Pathway to Stanford
