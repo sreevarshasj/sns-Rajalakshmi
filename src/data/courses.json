@@ -584,6 +584,72 @@
   ],
   "pg": [
     {
+      "slug": "mba",
+      "title": "MBA",
+      "tagline": "Industry-integrated management curriculum for future business leaders.",
+      "image": "/static/images/pg-cs.jpg",
+      "description": "The MBA at Dr. SNS Rajalakshmi CAS blends core management concepts with design thinking, focusing on strategy, finance, marketing, operations, and leadership. Learners work on real-time industry projects and simulations to become decision-makers in corporate, startup, and public sector environments.",
+      "metaDescription": "MBA at SNSRCAS. Specialization in finance, marketing, HR, and operations with strong industry exposure.",
+      "syllabus": [
+        "Managerial Economics",
+        "Financial Management",
+        "Marketing Strategy",
+        "Human Resource Management",
+        "Operations & Supply Chain",
+        "Business Analytics"
+      ],
+      "careers": [
+        {
+          "name": "Management Consultant",
+          "desc": "Advise organizations on strategy, profitability, and growth."
+        },
+        {
+          "name": "Marketing / Brand Manager",
+          "desc": "Own go-to-market plans, campaigns, and brand positioning."
+        },
+        {
+          "name": "HR / Talent Manager",
+          "desc": "Build and manage high-performing teams across sectors."
+        }
+      ],
+      "eligibility": "Any UG degree from a recognized university",
+      "duration": "2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "slug": "mca",
+      "title": "MCA",
+      "tagline": "Advanced computing and software development for IT professionals.",
+      "image": "/static/images/pg-cs.jpg",
+      "description": "The MCA programme focuses on deep technical competence in software engineering, databases, cloud, and applied AI. It is designed for graduates who want to build robust, scalable software products and lead engineering teams in IT, product companies, and startups.",
+      "metaDescription": "MCA at SNSRCAS. Focus on software engineering, databases, cloud, and applied AI.",
+      "syllabus": [
+        "Advanced Data Structures & Algorithms",
+        "Enterprise Java & .NET",
+        "Database Design & Administration",
+        "Cloud & Web Services",
+        "Software Architecture & Design Patterns",
+        "Project / Internship"
+      ],
+      "careers": [
+        {
+          "name": "Software Engineer / Developer",
+          "desc": "Design, build, and maintain enterprise-grade applications."
+        },
+        {
+          "name": "System Analyst",
+          "desc": "Translate business needs into scalable technical solutions."
+        },
+        {
+          "name": "Technical Lead",
+          "desc": "Guide engineering teams and own solution delivery."
+        }
+      ],
+      "eligibility": "UG degree with Computer Science / IT / related discipline",
+      "duration": "2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
       "slug": "msc-computer-science",
       "title": "M.Sc Computer Science",
       "tagline": "Advancing the frontiers of research and intelligent computing systems.",
@@ -601,9 +667,129 @@
         {
           "name": "Data Scientist",
           "desc": "Lead data strategy for global tech."
+        },
+        {
+          "name": "Research Engineer",
+          "desc": "Work on cutting-edge AI and systems research projects."
         }
       ],
       "eligibility": "Bachelor's degree in CS/IT",
+      "duration": "2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "slug": "msc-mathematics",
+      "title": "M.Sc Mathematics",
+      "tagline": "Advanced mathematical theories with applications in analytics, finance, and research.",
+      "image": "/static/images/pg-cs.jpg",
+      "description": "M.Sc Mathematics focuses on advanced algebra, analysis, differential equations, and applied statistics. The programme prepares students for research roles, analytics positions, and teaching careers that demand strong quantitative reasoning.",
+      "metaDescription": "M.Sc Mathematics at SNSRCAS. Strong foundation in pure and applied mathematics.",
+      "syllabus": [
+        "Real & Complex Analysis",
+        "Abstract Algebra",
+        "Differential Equations",
+        "Probability & Statistics",
+        "Numerical Methods",
+        "Optimization Techniques"
+      ],
+      "careers": [
+        {
+          "name": "Data / Quantitative Analyst",
+          "desc": "Apply mathematical models to solve business and financial problems."
+        },
+        {
+          "name": "Academic / Educator",
+          "desc": "Teach and mentor students in schools and higher education."
+        }
+      ],
+      "eligibility": "B.Sc Mathematics or equivalent",
+      "duration": "2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "slug": "mcom-general",
+      "title": "M.Com",
+      "tagline": "Advanced commerce education for careers in accounting, banking, and finance.",
+      "image": "/static/images/pg-cs.jpg",
+      "description": "The M.Com programme builds depth in financial accounting, taxation, corporate law, and financial markets. It is ideal for students aspiring to careers in banking, insurance, corporate finance, and higher studies in commerce.",
+      "metaDescription": "M.Com at SNSRCAS. Focus on advanced accounting, taxation, and financial markets.",
+      "syllabus": [
+        "Advanced Financial Accounting",
+        "Corporate Accounting",
+        "Income Tax & GST",
+        "Financial Markets & Services",
+        "Research Methodology in Commerce",
+        "Strategic Management"
+      ],
+      "careers": [
+        {
+          "name": "Senior Accountant",
+          "desc": "Handle complex accounting, compliance, and reporting functions."
+        },
+        {
+          "name": "Banking / Finance Professional",
+          "desc": "Work in retail, corporate, or investment banking roles."
+        }
+      ],
+      "eligibility": "B.Com or related UG degree",
+      "duration": "2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "slug": "mcom-ca",
+      "title": "M.Com (Computer Applications)",
+      "tagline": "Commerce with strong technology integration for digital-era finance roles.",
+      "image": "/static/images/pg-cs.jpg",
+      "description": "M.Com (CA) combines advanced commerce concepts with information systems, analytics, and ERP tools. Graduates are equipped to manage tech-enabled finance processes in modern organizations.",
+      "metaDescription": "M.Com (Computer Applications) at SNSRCAS. Tech-enabled commerce, analytics, and ERP.",
+      "syllabus": [
+        "E-Commerce & Digital Payments",
+        "Computerized Accounting Systems",
+        "Management Information Systems",
+        "Business Analytics for Finance",
+        "Database Management for Commerce",
+        "Project / Internship"
+      ],
+      "careers": [
+        {
+          "name": "Fintech / E-Commerce Specialist",
+          "desc": "Manage technology platforms in financial and online businesses."
+        },
+        {
+          "name": "Business / Systems Analyst",
+          "desc": "Bridge finance teams with technology implementation."
+        }
+      ],
+      "eligibility": "B.Com / B.Com (CA) or equivalent",
+      "duration": "2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "slug": "ma-english-literature",
+      "title": "M.A English Literature",
+      "tagline": "In-depth study of global literature, criticism, and communication.",
+      "image": "/static/images/pg-cs.jpg",
+      "description": "The M.A English Literature programme covers literary theory, world literature, linguistics, and advanced communication. It opens pathways in teaching, content, media, and research in humanities.",
+      "metaDescription": "M.A English Literature at SNSRCAS. Global literature, criticism, and communication-focused curriculum.",
+      "syllabus": [
+        "British & American Literature",
+        "Indian Writing in English",
+        "Literary Criticism & Theory",
+        "Linguistics & Stylistics",
+        "Research Methodology",
+        "Electives in Media / Communication"
+      ],
+      "careers": [
+        {
+          "name": "Lecturer / Academic",
+          "desc": "Teach literature and language in colleges and universities."
+        },
+        {
+          "name": "Content / Media Professional",
+          "desc": "Work in publishing, journalism, creative and corporate communication."
+        }
+      ],
+      "eligibility": "B.A English or any degree with strong English background",
       "duration": "2 years",
       "accreditation": "Bharathiar University"
     }
@@ -628,6 +814,146 @@
         }
       ],
       "eligibility": "Master's degree in CS",
+      "duration": "1-2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "slug": "mphil-management",
+      "title": "M.Phil Management",
+      "tagline": "Research-focused programme in organizational strategy, HR, and marketing.",
+      "image": "/static/images/mphil-cs.jpg",
+      "description": "The M.Phil in Management enables scholars to work on contemporary issues in strategy, human resources, marketing, and operations. It is ideal for those planning academic, consulting, or corporate research careers.",
+      "metaDescription": "M.Phil Management at SNSRCAS. Advanced research in strategy, HR, and marketing.",
+      "syllabus": [
+        "Research Methodology in Management",
+        "Advanced Organizational Behaviour",
+        "Strategic Management Studies",
+        "Specialized Area Seminar",
+        "Dissertation / Thesis"
+      ],
+      "careers": [
+        {
+          "name": "Management Research Scholar",
+          "desc": "Contribute to academic and industry-focused management research."
+        },
+        {
+          "name": "Consulting / Corporate Research",
+          "desc": "Support data-driven decisions in organizations and consulting firms."
+        }
+      ],
+      "eligibility": "MBA / M.Com / related PG degree",
+      "duration": "1-2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "slug": "mphil-commerce",
+      "title": "M.Phil Commerce",
+      "tagline": "Scholarly work in accounting, finance, taxation, and markets.",
+      "image": "/static/images/mphil-cs.jpg",
+      "description": "M.Phil Commerce is designed for postgraduates who wish to undertake rigorous research in accounting, taxation, banking, and financial markets. It acts as a strong bridge to Ph.D and specialized industry roles.",
+      "metaDescription": "M.Phil Commerce at SNSRCAS. Research in accounting, taxation, and financial markets.",
+      "syllabus": [
+        "Research Methodology in Commerce",
+        "Contemporary Issues in Accounting & Finance",
+        "Seminar on Taxation / Banking",
+        "Research Colloquium",
+        "Dissertation / Thesis"
+      ],
+      "careers": [
+        {
+          "name": "Academic / Commerce Faculty",
+          "desc": "Teach and guide UG/PG students in commerce disciplines."
+        },
+        {
+          "name": "Financial Research Analyst",
+          "desc": "Work on market, policy, and financial sector research."
+        }
+      ],
+      "eligibility": "M.Com or equivalent PG in Commerce",
+      "duration": "1-2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "slug": "mphil-tamil",
+      "title": "M.Phil Tamil",
+      "tagline": "Focused research on Tamil language, literature, and culture.",
+      "image": "/static/images/mphil-cs.jpg",
+      "description": "The M.Phil Tamil programme encourages original research in classical and modern Tamil literature, linguistics, and cultural studies, nurturing scholars who preserve and advance regional heritage.",
+      "metaDescription": "M.Phil Tamil at SNSRCAS. Research in Tamil language, literature, and culture.",
+      "syllabus": [
+        "Research Methods in Tamil Studies",
+        "Classical & Modern Tamil Literature",
+        "Tamil Linguistics",
+        "Field / Textual Study",
+        "Dissertation / Thesis"
+      ],
+      "careers": [
+        {
+          "name": "Tamil Academic / Researcher",
+          "desc": "Teach and publish in Tamil language and literature."
+        },
+        {
+          "name": "Content / Media Specialist",
+          "desc": "Work in Tamil publishing, media, and cultural organizations."
+        }
+      ],
+      "eligibility": "M.A Tamil or equivalent",
+      "duration": "1-2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "slug": "mphil-english",
+      "title": "M.Phil English",
+      "tagline": "Advanced research in English language, literature, and criticism.",
+      "image": "/static/images/mphil-cs.jpg",
+      "description": "M.Phil English develops scholars in critical theory, comparative literature, and linguistics. It prepares candidates for doctoral research and advanced roles in academia and communication-heavy industries.",
+      "metaDescription": "M.Phil English at SNSRCAS. Research in English literature, linguistics, and criticism.",
+      "syllabus": [
+        "Research Methodology in English",
+        "Literary Theory & Criticism",
+        "Area / Author-Specific Study",
+        "Seminar & Colloquium",
+        "Dissertation / Thesis"
+      ],
+      "careers": [
+        {
+          "name": "English Academic / Scholar",
+          "desc": "Teach, research, and publish in English studies."
+        },
+        {
+          "name": "Editorial / Communication Roles",
+          "desc": "Lead content and communication in media and corporates."
+        }
+      ],
+      "eligibility": "M.A English or equivalent",
+      "duration": "1-2 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "slug": "mphil-library-science",
+      "title": "M.Phil Library Science",
+      "tagline": "Research in information management, knowledge organization, and digital libraries.",
+      "image": "/static/images/mphil-cs.jpg",
+      "description": "The M.Phil Library Science programme focuses on modern information systems, digital libraries, knowledge organization, and user behavior. It is suited for professionals who want to lead academic and research libraries.",
+      "metaDescription": "M.Phil Library Science at SNSRCAS. Research in information and knowledge management.",
+      "syllabus": [
+        "Research Methods in Library & Information Science",
+        "Knowledge Organization & Retrieval",
+        "Digital Libraries & Repositories",
+        "User Studies & Analytics",
+        "Dissertation / Thesis"
+      ],
+      "careers": [
+        {
+          "name": "Library / Information Scientist",
+          "desc": "Lead academic or corporate libraries and information centers."
+        },
+        {
+          "name": "Knowledge Manager",
+          "desc": "Design and manage knowledge systems in organizations."
+        }
+      ],
+      "eligibility": "Master’s in Library & Information Science or equivalent",
       "duration": "1-2 years",
       "accreditation": "Bharathiar University"
     }

@@ -60,17 +60,6 @@ export const EnquiryPage = () => {
                                 class="w-full px-6 py-4 rounded-2xl border border-gray-200 focus:border-[#B0CB1F] focus:ring-4 focus:ring-green-50 outline-none transition-all" />
                         </div>
 
-                        <!-- College Choice -->
-                        <div class="space-y-2">
-                            <label class="block text-sm font-bold text-gray-700 ml-1">Preferred College *</label>
-                            <select name="college" required 
-                                class="w-full px-6 py-4 rounded-2xl border border-gray-200 focus:border-[#B0CB1F] focus:ring-4 focus:ring-green-50 outline-none transition-all bg-white appearance-none">
-                                <option value="" disabled selected>Select College</option>
-                                <option value="Dr. SNS Rajalakshmi CAS">Dr. SNS Rajalakshmi CAS</option>
-                                <option value="SNS College of Technology">SNS College of Technology</option>
-                                <option value="SNS College of Engineering">SNS College of Engineering</option>
-                            </select>
-                        </div>
                     </div>
 
                     <div class="pt-6">
