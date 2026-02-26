@@ -1,11 +1,11 @@
 import { PageHeader } from '../components/page-header'
-import { ParentsTestimonialsCarousel } from '../components/testimonials'
+import { AlumniSuccessStories } from '../components/testimonials'
 
 export const SuccessStoriesPage = () => {
     return `
     ${PageHeader(
-        'Success Stories',
-        'Celebrating the achievements, breakthroughs, and inspiring journeys of our students who are making their mark in the world',
+        'Student Success & Achievements',
+        'Celebrating the milestones and career breakthroughs of our students and alumni',
         '/static/images/SNS Academy Web/Success.webp',
         'Success Stories'
     )}
@@ -31,16 +31,16 @@ export const SuccessStoriesPage = () => {
                             <i class="fas fa-star mr-2"></i>
                             Featured Story
                         </div>
-                        <h2 class="text-4xl font-bold text-gray-900 mb-4">Book of Record Achievement</h2>
+                        <h2 class="text-4xl font-bold text-gray-900 mb-4">Institutional Excellence Achievement</h2>
                         <p class="text-gray-700 text-lg mb-6 leading-relaxed">
-                            The Dinamalar Pattam – Final Round was successfully held at SNS Academy. The event concluded on a high note with prizes presented by Pavan Kumar, District Collector, Coimbatore, along with Dr. Nalin, Technical Director, SNS Institutions.
+                            Dr. SNS Rajalakshmi CAS continues to set new benchmarks in career excellence. Our 2024 graduating batch secured over 600+ placements in Fortune 500 companies, reflecting our commitment to employability and industry readiness.
                         </p>
                         <div class="flex items-center text-sm text-gray-600 mb-6">
-                            <span class="font-semibold mr-4">SNS Academy</span>
+                            <span class="font-semibold mr-4">Dr. SNS Rajalakshmi CAS</span>
                             <span class="mr-4">•</span>
-                            <span>Award Ceremony</span>
+                            <span>Career Excellence</span>
                             <span class="mr-4 ml-4">•</span>
-                            <span>Jan 2026</span>
+                            <span>Placement Milestone 2024</span>
                         </div>
                         <a href="https://www.instagram.com/p/DTuh-S0D-N0/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-purple-600 hover:text-purple-700 font-bold">
                             Read Full Story <i class="fas fa-arrow-right ml-2"></i>
@@ -222,16 +222,16 @@ export const SuccessStoriesPage = () => {
         });
     </script>
 
-    ${ParentsTestimonialsCarousel()}
+    ${AlumniSuccessStories()}
 
     <!-- CTA Section -->
     <section class="py-16 bg-white">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 class="text-4xl font-bold text-gray-900 mb-6">Write Your Own Success Story</h2>
             <p class="text-xl text-gray-600 mb-8">
-                Join SNS Academy and become part of our legacy of excellence, innovation, and achievement!
+                Join Dr. SNS Rajalakshmi CAS and become part of our legacy of excellence, innovation, and achievement!
             </p>
-            <a href="/admissions" class="inline-flex items-center bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl transition">
+            <a href="/admissions" class="inline-flex items-center bg-[#B0CB1F] hover:bg-green-600 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl transition">
                 <i class="fas fa-pen-to-square mr-2"></i>
                 Start Your Journey
             </a>

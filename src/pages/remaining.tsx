@@ -5,7 +5,7 @@ export const InnovationPage = () => {
     return `
     ${PageHeader(
         'SNS Innovation Hub',
-        'Powered by India\'s First Patented GenAI Design Thinking Framework | India\'s Y-Combinator for Schools',
+        'Powered by India\'s First Patented GenAI Design Thinking Framework | India\'s Hub for Future Leaders',
         '/static/images/pillar_industry.jpg',
         'Innovation Hub'
     )}
@@ -16,22 +16,22 @@ export const InnovationPage = () => {
                 <div>
                     <h2 class="text-4xl font-bold mb-6">About SNS iHub</h2>
                     <p class="text-lg text-gray-700 leading-relaxed mb-6">
-                        SNS iHub is an initiative by SNS Institutions to foster startups by providing a prototyping space immersed in an ambience of creativity and our <strong class="text-orange-600">patented GenAI-powered Design Thinking framework</strong>.
+                        SNS iHub is an initiative by SNS Institutions to foster startups and industry collaborations by providing a prototyping space immersed in an ambience of creativity and our <strong class="text-[#B0CB1F]">patented GenAI-powered Design Thinking framework</strong>.
                     </p>
                     <p class="text-lg text-gray-700 leading-relaxed">
-                        The center helps identify societal/industrial needs and solve them using our AI-enhanced design thinking approach, mentored by experts from academia and industry.
+                        The center helps identify societal/industrial needs and solve them using our AI-enhanced design thinking approach, mentored by experts from academia and industry, preparing students for the modern workforce.
                     </p>
                 </div>
                 <div class="bg-purple-50 rounded-2xl p-8">
                     <h3 class="text-2xl font-bold mb-6">RADICAL Technologies</h3>
                     <ul class="space-y-3">
-                        <li class="flex items-start"><i class="fas fa-robot text-orange-600 mr-3 mt-1"></i><span>Robotics & Automation</span></li>
-                        <li class="flex items-start"><i class="fas fa-vr-cardboard text-orange-600 mr-3 mt-1"></i><span>AR/VR Technology</span></li>
-                        <li class="flex items-start"><i class="fas fa-brain text-orange-600 mr-3 mt-1"></i><span>Data Science/AI/ML</span></li>
-                        <li class="flex items-start"><i class="fas fa-network-wired text-orange-600 mr-3 mt-1"></i><span>IoT/Cybersecurity</span></li>
-                        <li class="flex items-start"><i class="fas fa-wifi text-orange-600 mr-3 mt-1"></i><span>Communication Tech</span></li>
-                        <li class="flex items-start"><i class="fas fa-cube text-orange-600 mr-3 mt-1"></i><span>Additive Manufacturing</span></li>
-                        <li class="flex items-start"><i class="fas fa-code text-orange-600 mr-3 mt-1"></i><span>Low Code/No Code</span></li>
+                        <li class="flex items-start"><i class="fas fa-robot text-[#B0CB1F] mr-3 mt-1"></i><span>Robotics & Automation</span></li>
+                        <li class="flex items-start"><i class="fas fa-vr-cardboard text-[#B0CB1F] mr-3 mt-1"></i><span>AR/VR Technology</span></li>
+                        <li class="flex items-start"><i class="fas fa-brain text-[#B0CB1F] mr-3 mt-1"></i><span>Data Science/AI/ML</span></li>
+                        <li class="flex items-start"><i class="fas fa-network-wired text-[#B0CB1F] mr-3 mt-1"></i><span>IoT/Cybersecurity</span></li>
+                        <li class="flex items-start"><i class="fas fa-wifi text-[#B0CB1F] mr-3 mt-1"></i><span>Communication Tech</span></li>
+                        <li class="flex items-start"><i class="fas fa-cube text-[#B0CB1F] mr-3 mt-1"></i><span>Additive Manufacturing</span></li>
+                        <li class="flex items-start"><i class="fas fa-code text-[#B0CB1F] mr-3 mt-1"></i><span>Low Code/No Code</span></li>
                     </ul>
                 </div>
             </div>
@@ -388,8 +388,8 @@ export const InnovationPage = () => {
 export const AboutPage = () => {
     return `
     ${PageHeader(
-        'About SNS Academy',
-        'Redesigning Common Minds & Business Towards Excellence',
+        'About Dr. SNS Rajalakshmi CAS',
+        'Building industry-ready professionals through Design Thinking methodologies.',
         '/static/images/hero.png',
         'About Us'
     )}
@@ -410,26 +410,26 @@ export const AboutPage = () => {
                 
                 <div>
                     <div class="mb-12">
-                        <span class="text-orange-600 font-bold tracking-wider uppercase text-sm mb-2 block">Our Vision</span>
+                        <span class="text-[#B0CB1F] font-bold tracking-wider uppercase text-sm mb-2 block">Our Vision</span>
                         <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-gray-900">
-                            Building an <span class="text-orange-600">Entrepreneurial Mindset</span>
+                            Nurturing <span class="text-[#B0CB1F]">Future Leaders</span>
                         </h2>
                         <p class="text-lg text-gray-600 leading-relaxed mb-6">
-                            We believe in nurturing the next generation of innovators through our <strong>GenAI-Powered Design Thinking Framework (Patented)</strong>. Our approach goes beyond textbooks, embedding empathy and creativity into the core of learning.
+                            At Dr. SNS Rajalakshmi CAS, we believe in empowering students through our <strong>GenAI-Powered Design Thinking Framework</strong>. We aim to bridge the gap between academia and industry.
                         </p>
                         <p class="text-lg text-gray-600 leading-relaxed">
-                            <strong>Sincerity, Nobility, and Service</strong> are not just our core values—they are the guiding principles that shape every student's character at SNS Academy.
+                            <strong>Sincerity, Nobility, and Service</strong> are the guiding principles that shape every student's professional journey.
                         </p>
                     </div>
 
                     <div class="space-y-6">
                         <div class="flex items-start">
-                            <div class="w-12 h-12 bg-orange-50 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
-                                <i class="fas fa-brain text-xl text-orange-600"></i>
+                            <div class="w-12 h-12 bg-green-50 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                <i class="fas fa-brain text-xl text-[#B0CB1F]"></i>
                             </div>
                             <div>
                                 <h4 class="font-bold text-gray-900 text-lg">Design Thinking</h4>
-                                <p class="text-gray-600 text-sm">Solving real-world problems with empathy.</p>
+                                <p class="text-gray-600 text-sm">Empowering students to solve industry challenges.</p>
                             </div>
                         </div>
                         <div class="flex items-start">
@@ -575,13 +575,13 @@ export const AboutPage = () => {
                     <div class="flex items-center mb-6">
                         <img src="/static/images/chairman.png" alt="Dr. S.N. Subbramanian" class="w-20 h-20 rounded-full object-cover mr-4 border-2 border-white shadow-sm">
                         <div>
-                            <h3 class="text-xl font-bold text-gray-900"><span class="text-[70%]">Deiva Thiru</span><br/><span class="text-[90%] font-[900]">Dr. S.N. Subbramanian</span></h3>
-                            <p class="text-orange-600 text-sm font-semibold mt-1">Founder Chairman</p>
+                            <h3 class="text-xl font-bold text-gray-900"><span class="text-[70%]">Founder Chairman</span><br/><span class="text-[90%] font-[900]">Dr. S.N. Subbramanian</span></h3>
+                            <p class="text-[#B0CB1F] text-sm font-semibold mt-1">A Visionary Leader</p>
                         </div>
                     </div>
                     <div class="space-y-4">
                         <p class="text-gray-600 text-sm leading-relaxed italic">
-                            "We believe that every child is a design thinker. Through our unique Design Thinking framework and 3P Culture, we prepare students not just for exams, but for life."
+                            "Our mission is to provide world-class education that empowers students to lead with integrity and innovate for a better future."
                         </p>
                     </div>
                 </div>
@@ -592,12 +592,12 @@ export const AboutPage = () => {
                         <img src="/static/images/correspondent.png" alt="Dr. S. Rajalakshmi" class="w-20 h-20 rounded-full object-cover mr-4 border-2 border-white shadow-sm">
                         <div>
                             <h3 class="text-xl font-bold text-gray-900">Dr. S. Rajalakshmi</h3>
-                            <p class="text-orange-600 text-sm font-semibold mt-1">Chairman / Correspondent</p>
+                            <p class="text-[#B0CB1F] text-sm font-semibold mt-1">Chairman / Correspondent</p>
                         </div>
                     </div>
                     <div class="space-y-4">
                         <p class="text-gray-600 text-sm leading-relaxed italic">
-                            "We focus on holistic development through our 5 Pillars Mission. Our experienced faculty nurtures each child's unique potential, preparing them for global opportunities."
+                            "We foster an environment where technical skills and humane values coexist, ensuring our graduates are ready for global challenges."
                         </p>
                     </div>
                 </div>
@@ -605,15 +605,15 @@ export const AboutPage = () => {
                 <!-- Technical Director -->
                 <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-lg transition duration-300">
                     <div class="flex items-center mb-6">
-                        <img src="/static/images/td.png" alt="Nalin SNS" class="w-20 h-20 rounded-full object-cover mr-4 border-2 border-white shadow-sm">
+                        <img src="/static/images/td.png" alt="Dr. S. Nalin Vimal Kumar" class="w-20 h-20 rounded-full object-cover mr-4 border-2 border-white shadow-sm">
                         <div>
-                            <h3 class="text-xl font-bold text-gray-900">Nalin SNS</h3>
-                            <p class="text-orange-600 text-sm font-semibold mt-1">Technical Director</p>
+                            <h3 class="text-xl font-bold text-gray-900">Dr. S. Nalin Vimal Kumar</h3>
+                            <p class="text-[#B0CB1F] text-sm font-semibold mt-1">Technical Director</p>
                         </div>
                     </div>
                     <div class="space-y-4">
                         <p class="text-gray-600 text-sm leading-relaxed italic">
-                            "We aim to build <strong class='text-gray-900'>1000 AI startups in 10 years</strong>. SNS iHub serves as India's Y-Combinator, focused on SHAAARP industries and RADICAL technologies."
+                            "Innovation is at the heart of everything we do. Through SNS iHub, we are committed to building a startup ecosystem for our students."
                         </p>
                     </div>
                 </div>
@@ -640,14 +640,14 @@ export const ContactPage = () => {
                     <h2 class="text-3xl font-bold mb-8">Get In Touch</h2>
                     <div class="space-y-6">
                         <div class="flex items-start">
-                            <i class="fas fa-map-marker-alt text-3xl text-orange-600 mr-4"></i>
+                            <i class="fas fa-map-marker-alt text-3xl text-[#B0CB1F] mr-4"></i>
                             <div>
                                 <h3 class="font-bold text-xl mb-2">Address</h3>
-                                <p class="text-gray-700">SNS Academy,<br>Thudiyalur - Saravanampatti Road,<br>Vellakinar Post,<br>Coimbatore - 641029.</p>
+                                <p class="text-gray-700">Dr. SNS Rajalakshmi College of Arts and Science,<br>Thudiyalur - Saravanampatti Road,<br>Vellakinar Post,<br>Coimbatore - 641029.</p>
                             </div>
                         </div>
                         <div class="flex items-start">
-                            <i class="fas fa-phone text-3xl text-orange-600 mr-4"></i>
+                            <i class="fas fa-phone text-3xl text-[#B0CB1F] mr-4"></i>
                             <div>
                                 <h3 class="font-bold text-xl mb-2">Phone</h3>
                                 <p class="text-gray-700">Admission: +91 96299 37861<br>Landline: +91 75300 93730</p>
@@ -657,7 +657,7 @@ export const ContactPage = () => {
                             <i class="fas fa-envelope text-3xl text-green-600 mr-4"></i>
                             <div>
                                 <h3 class="font-bold text-xl mb-2">Email</h3>
-                                <p class="text-gray-700">General: info@snsacademy.org<br>Career: job@snsgroups.com</p>
+                                <p class="text-gray-700">General: info@snsrcas.ac.in<br>Career: job@snsgroups.com</p>
                             </div>
                         </div>
                         <div class="flex items-start">
@@ -811,7 +811,7 @@ export const AdmissionsPage = () => {
     return `
     ${PageHeader(
         'Admissions 2026-27',
-        'Begin Your Child\'s Journey to Excellence',
+        'Your Future Begins Here',
         '/static/images/hero.png',
         'Admissions'
     )}
@@ -821,39 +821,39 @@ export const AdmissionsPage = () => {
             <h2 class="text-4xl font-bold text-center mb-12">Admission Process</h2>
             <div class="space-y-8">
                 <div class="flex items-start">
-                    <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0 mr-6">
-                        <span class="text-2xl font-bold text-orange-600">1</span>
+                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mr-6">
+                        <span class="text-2xl font-bold text-[#B0CB1F]">1</span>
                     </div>
                     <div>
-                        <h3 class="text-2xl font-bold mb-2">Register</h3>
-                        <p class="text-gray-700">Visit school on any working day between 9:00 AM to 5:00 PM and register for your child's admission.</p>
+                        <h3 class="text-2xl font-bold mb-2">Application</h3>
+                        <p class="text-gray-700">Apply online or visit the campus to submit your application with required documents.</p>
                     </div>
                 </div>
                 <div class="flex items-start">
                     <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0 mr-6">
-                        <span class="text-2xl font-bold text-orange-600">2</span>
+                        <span class="text-2xl font-bold text-[#B0CB1F]">2</span>
                     </div>
                     <div>
-                        <h3 class="text-2xl font-bold mb-2">Assessment</h3>
-                        <p class="text-gray-700">Written assessment in English, Mathematics, Language, and General Knowledge according to School's syllabi.</p>
+                        <h3 class="text-2xl font-bold mb-2">Entrance/Eligibility</h3>
+                        <p class="text-gray-700">Admission is based on merit in the qualifying exam or through designated entrance tests.</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <div class="w-12 h-12 bg-green-50 rounded-full flex items-center justify-center flex-shrink-0 mr-6">
+                        <span class="text-2xl font-bold text-green-600">3</span>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Counselling</h3>
+                        <p class="text-gray-700">Personal interview and career counselling session to align your goals with the programme.</p>
                     </div>
                 </div>
                 <div class="flex items-start">
                     <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mr-6">
-                        <span class="text-2xl font-bold text-green-600">3</span>
+                        <span class="text-2xl font-bold text-[#B0CB1F]">4</span>
                     </div>
                     <div>
-                        <h3 class="text-2xl font-bold mb-2">Interview</h3>
-                        <p class="text-gray-700">Interview to determine alignment of parental views with school philosophy and interpret student scores.</p>
-                    </div>
-                </div>
-                <div class="flex items-start">
-                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center flex-shrink-0 mr-6">
-                        <span class="text-2xl font-bold text-orange-600">4</span>
-                    </div>
-                    <div>
-                        <h3 class="text-2xl font-bold mb-2">Selection</h3>
-                        <p class="text-gray-700">Results compiled on merit by Admissions Committee. Seats offered in order of merit.</p>
+                        <h3 class="text-2xl font-bold mb-2">Confirmation</h3>
+                        <p class="text-gray-700">Verification of original documents and fee payment to secure your seat.</p>
                     </div>
                 </div>
             </div>

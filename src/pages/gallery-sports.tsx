@@ -10,11 +10,11 @@ export const GalleryPage = () => {
         'Gallery'
     )}
 
-    <!-- Life at SNS Academy -->
-    <section class="py-16 bg-gradient-to-br from-yellow-50 to-orange-50">
+    <!-- Campus Life @ Dr. SNS Rajalakshmi CAS -->
+    <section class="py-16 bg-gradient-to-br from-green-50 to-[#B0CB1F]/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-center mb-4">Life @ SNS Academy</h2>
-            <p class="text-center text-xl text-gray-600 mb-12">Where learning meets joy, and every day is an adventure!</p>
+            <h2 class="text-4xl font-bold text-center mb-4">Campus Life @ Dr. SNS Rajalakshmi CAS</h2>
+            <p class="text-center text-xl text-gray-600 mb-12">Where learning meets joy, and every day is a step towards your career!</p>
             
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
                 <div class="bg-white rounded-2xl overflow-hidden shadow-xl card-hover">
@@ -26,14 +26,14 @@ export const GalleryPage = () => {
                         </div>
                     </div>
                     <div class="p-6">
-                        <h3 class="text-2xl font-bold mb-2">Little Graduates</h3>
-                        <p class="text-gray-600">Celebrating achievements and milestones of our youngest learners</p>
+                        <h3 class="text-2xl font-bold mb-2">Convocation Excellence</h3>
+                        <p class="text-gray-600">Celebrating achievements and milestones of our graduates</p>
                     </div>
                 </div>
                 
                 <div class="bg-white rounded-2xl overflow-hidden shadow-xl card-hover">
                     <div class="h-64 relative overflow-hidden">
-                        <img src="/static/images/SNS Academy Web/Colla Work.png" alt="Collaborative Work" class="w-full h-full object-cover">
+                        <img src="/static/images/SNS Academy Web/Colla Work.png" alt="Collaborative Learning at Dr. SNS Rajalakshmi CAS" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
                         <div class="absolute bottom-4 left-4 text-white">
                             <i class="fas fa-users text-3xl mb-2"></i>
@@ -47,69 +47,69 @@ export const GalleryPage = () => {
                 
                 <div class="bg-white rounded-2xl overflow-hidden shadow-xl card-hover">
                     <div class="h-64 relative overflow-hidden">
-                        <img src="/static/images/SNS Academy Web/Happy Envirn.png" alt="Happy Environment" class="w-full h-full object-cover">
+                        <img src="/static/images/SNS Academy Web/Happy Envirn.png" alt="Campus Life at Dr. SNS Rajalakshmi CAS" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
                         <div class="absolute bottom-4 left-4 text-white">
                             <i class="fas fa-smile-beam text-3xl mb-2"></i>
                         </div>
                     </div>
                     <div class="p-6">
-                        <h3 class="text-2xl font-bold mb-2">Happy Environment</h3>
-                        <p class="text-gray-600">Nurturing positive atmosphere where every child thrives</p>
+                        <h3 class="text-2xl font-bold mb-2">Campus Culture</h3>
+                        <p class="text-gray-600">Nurturing a vibrant academic environment where innovation thrives</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- School Blocks -->
+    <!-- College Blocks -->
     <section class="py-16 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-center mb-4">School Campus</h2>
-            <p class="text-center text-xl text-gray-600 mb-12">Wi-Fi enabled campus with smart classrooms and modern facilities</p>
+            <h2 class="text-4xl font-bold text-center mb-4">College Campus</h2>
+            <p class="text-center text-xl text-gray-600 mb-12">Wi-Fi enabled campus with smart classrooms and interactive labs</p>
             
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
                 <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8 shadow-lg">
                     <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-building text-4xl text-blue-600"></i>
+                        <i class="fas fa-microscope text-4xl text-blue-600"></i>
                     </div>
-                    <h3 class="text-2xl font-bold text-center mb-4">A Block</h3>
-                    <p class="text-gray-700 text-center">Primary academic block with smart classrooms</p>
+                    <h3 class="text-2xl font-bold text-center mb-4">Science Block</h3>
+                    <p class="text-gray-700 text-center">State-of-the-art labs for life sciences and physical research</p>
                 </div>
                 
                 <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl p-8 shadow-lg">
                     <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-school text-4xl text-purple-600"></i>
+                        <i class="fas fa-palette text-4xl text-purple-600"></i>
                     </div>
-                    <h3 class="text-2xl font-bold text-center mb-4">B Block</h3>
-                    <p class="text-gray-700 text-center">Secondary education wing with advanced facilities</p>
+                    <h3 class="text-2xl font-bold text-center mb-4">Arts Block</h3>
+                    <p class="text-gray-700 text-center">Creative spaces for humanities, languages, and design</p>
                 </div>
                 
                 <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-8 shadow-lg">
                     <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-landmark text-4xl text-green-600"></i>
+                        <i class="fas fa-user-tie text-4xl text-green-600"></i>
                     </div>
-                    <h3 class="text-2xl font-bold text-center mb-4">C Block</h3>
-                    <p class="text-gray-700 text-center">Senior secondary and administrative block</p>
+                    <h3 class="text-2xl font-bold text-center mb-4">Management Block</h3>
+                    <p class="text-gray-700 text-center">Contemporary wing for business studies and administration</p>
                 </div>
             </div>
 
             <div class="grid md:grid-cols-4 gap-6">
-                <div class="bg-white rounded-xl p-6 shadow-md text-center">
-                    <i class="fas fa-door-open text-4xl text-indigo-600 mb-3"></i>
-                    <h4 class="font-bold">Reception</h4>
+                <div class="bg-white rounded-xl p-6 shadow-md text-center border-b-4 border-[#B0CB1F]">
+                    <i class="fas fa-laptop text-4xl text-[#B0CB1F] mb-3"></i>
+                    <h4 class="font-bold">Digital Labs</h4>
                 </div>
-                <div class="bg-white rounded-xl p-6 shadow-md text-center">
-                    <i class="fas fa-chalkboard text-4xl text-blue-600 mb-3"></i>
-                    <h4 class="font-bold">Smart Classrooms</h4>
+                <div class="bg-white rounded-xl p-6 shadow-md text-center border-b-4 border-[#B0CB1F]">
+                    <i class="fas fa-book-reader text-4xl text-[#B0CB1F] mb-3"></i>
+                    <h4 class="font-bold">Central Library</h4>
                 </div>
-                <div class="bg-white rounded-xl p-6 shadow-md text-center">
-                    <i class="fas fa-baby text-4xl text-pink-600 mb-3"></i>
-                    <h4 class="font-bold">Pre-KG</h4>
+                <div class="bg-white rounded-xl p-6 shadow-md text-center border-b-4 border-[#B0CB1F]">
+                    <i class="fas fa-graduation-cap text-4xl text-[#B0CB1F] mb-3"></i>
+                    <h4 class="font-bold">Placement Cell</h4>
                 </div>
-                <div class="bg-white rounded-xl p-6 shadow-md text-center">
-                    <i class="fas fa-child text-4xl text-purple-600 mb-3"></i>
-                    <h4 class="font-bold">LKG & UKG</h4>
+                <div class="bg-white rounded-xl p-6 shadow-md text-center border-b-4 border-[#B0CB1F]">
+                    <i class="fas fa-brain text-4xl text-[#B0CB1F] mb-3"></i>
+                    <h4 class="font-bold">Innovation Hub</h4>
                 </div>
             </div>
         </div>
@@ -507,7 +507,7 @@ export const SportsClubsPage = () => {
             <p class="text-xl mb-8">Join our sports teams and clubs to unlock your potential!</p>
             <a href="/admissions" class="bg-white text-green-600 hover:bg-gray-100 px-8 py-4 rounded-xl font-bold text-lg transition inline-block">
                 <i class="fas fa-trophy mr-2"></i>
-                Join SNS Academy
+                Join Dr. SNS Rajalakshmi CAS
             </a>
         </div>
     </section>
@@ -519,7 +519,7 @@ export const BrochurePage = () => {
     return `
     ${PageHeader(
         'Digital Brochure',
-        'Download our complete prospectus and learn more about SNS Academy',
+        'Download our complete prospectus and learn more about Dr. SNS Rajalakshmi CAS',
         '/static/images/hero.png',
         'Brochure'
     )}
@@ -528,9 +528,9 @@ export const BrochurePage = () => {
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-12 text-center shadow-xl">
                 <i class="fas fa-file-pdf text-8xl text-red-600 mb-8"></i>
-                <h2 class="text-4xl font-bold mb-4">SNS Academy Prospectus</h2>
+                <h2 class="text-4xl font-bold mb-4">Dr. SNS Rajalakshmi CAS Prospectus</h2>
                 <p class="text-xl text-gray-700 mb-8">
-                    Comprehensive guide with complete information about our programs, facilities, admission process, and fees structure.
+                    Comprehensive guide with complete information about our degree programmes, facilities, placement track record, and admission process.
                 </p>
                 
                 <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
@@ -554,8 +554,8 @@ export const BrochurePage = () => {
                     <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
                         <i class="fas fa-graduation-cap text-3xl text-purple-600"></i>
                     </div>
-                    <h3 class="font-bold text-lg mb-2">Academic Programs</h3>
-                    <p class="text-sm text-gray-600">Nursery to Grade XII curriculum details</p>
+                    <h3 class="font-bold text-lg mb-2">Degree Programmes</h3>
+                    <p class="text-sm text-gray-600">UG, PG and Research curriculum details</p>
                 </div>
                 
                 <div class="text-center">

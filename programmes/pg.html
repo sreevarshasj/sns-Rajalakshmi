@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="/static/images/Favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PG Programmes | Dr. SNS Rajalakshmi College of Arts and Science (Autonomous)</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .branding-bg {
+            background-color: #B0CB1F;
+        }
+
+        .branding-text {
+            color: #B0CB1F;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+    </style>
+    <script src="/static/js/components.js" defer></script>
+</head>
+
+<body class="bg-gray-50 antialiased">
+    <app-header></app-header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-gradient py-24 text-white relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+                <h1 class="text-5xl lg:text-7xl font-extrabold mb-6">Postgraduate <span
+                        class="text-[#B0CB1F]">Programmes</span></h1>
+                <p class="text-xl max-w-2xl mx-auto opacity-90 leading-relaxed">
+                    Advanced specialization for the next generation of leaders and innovators.
+                </p>
+            </div>
+        </section>
+
+        <!-- Course List -->
+        <section class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- MBA -->
+                    <div
+                        class="bg-white rounded-3xl p-8 shadow-lg border border-gray-100 hover:shadow-2xl transition duration-300">
+                        <div class="w-12 h-12 branding-bg text-white rounded-xl flex items-center justify-center mb-6">
+                            <i class="fas fa-user-tie text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">MBA</h3>
+                        <p class="text-gray-500 text-sm mb-4">Master of Business Administration</p>
+                        <p class="text-gray-600 text-sm italic">Industry-integrated management curriculum.</p>
+                    </div>
+
+                    <!-- MCA -->
+                    <div
+                        class="bg-white rounded-3xl p-8 shadow-lg border border-gray-100 hover:shadow-2xl transition duration-300">
+                        <div class="w-12 h-12 branding-bg text-white rounded-xl flex items-center justify-center mb-6">
+                            <i class="fas fa-laptop-code text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">MCA</h3>
+                        <p class="text-gray-500 text-sm mb-4">Master of Computer Applications</p>
+                        <p class="text-gray-600 text-sm italic">Advanced computing and software development.</p>
+                    </div>
+
+                    <!-- M.Sc CS -->
+                    <div
+                        class="bg-white rounded-3xl p-8 shadow-lg border border-gray-100 hover:shadow-2xl transition duration-300">
+                        <div class="w-12 h-12 branding-bg text-white rounded-xl flex items-center justify-center mb-6">
+                            <i class="fas fa-microchip text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">M.Sc. Computer Science</h3>
+                        <p class="text-gray-600 text-sm italic">Research-oriented computer science studies.</p>
+                    </div>
+
+                    <!-- M.Sc Math -->
+                    <div
+                        class="bg-white rounded-3xl p-8 shadow-lg border border-gray-100 hover:shadow-2xl transition duration-300">
+                        <div class="w-12 h-12 branding-bg text-white rounded-xl flex items-center justify-center mb-6">
+                            <i class="fas fa-square-root-variable text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">M.Sc. Mathematics</h3>
+                        <p class="text-gray-600 text-sm italic">Advanced mathematical theories and applications.</p>
+                    </div>
+
+                    <!-- M.Com -->
+                    <div
+                        class="bg-white rounded-3xl p-8 shadow-lg border border-gray-100 hover:shadow-2xl transition duration-300">
+                        <div class="w-12 h-12 branding-bg text-white rounded-xl flex items-center justify-center mb-6">
+                            <i class="fas fa-calculator text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">M.Com.</h3>
+                        <p class="text-gray-500 text-sm mb-4">Master of Commerce</p>
+                        <p class="text-gray-600 text-sm italic">Specialization in commerce and accounting.</p>
+                    </div>
+
+                    <!-- M.Com CA -->
+                    <div
+                        class="bg-white rounded-3xl p-8 shadow-lg border border-gray-100 hover:shadow-2xl transition duration-300">
+                        <div class="w-12 h-12 branding-bg text-white rounded-xl flex items-center justify-center mb-6">
+                            <i class="fas fa-database text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">M.Com. (CA)</h3>
+                        <p class="text-gray-600 text-sm italic">Commerce with Computer Applications integration.</p>
+                    </div>
+
+                    <!-- M.A English -->
+                    <div
+                        class="bg-white rounded-3xl p-8 shadow-lg border border-gray-100 hover:shadow-2xl transition duration-300">
+                        <div class="w-12 h-12 branding-bg text-white rounded-xl flex items-center justify-center mb-6">
+                            <i class="fas fa-book text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">M.A. English Literature</h3>
+                        <p class="text-gray-600 text-sm italic">In-depth study of global literature and linguistics.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <app-footer></app-footer>
+</body>
+
+</html>

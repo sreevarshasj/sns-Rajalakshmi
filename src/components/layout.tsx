@@ -8,8 +8,8 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>${title} | SNS Academy - Design Thinking CBSE School Coimbatore</title>
-        <meta name="description" content="SNS Academy - India's first Design Thinking CBSE school in Coimbatore. Nursery to Grade XII with world-class facilities.">
+        <title>${title} | Dr. SNS Rajalakshmi College of Arts and Science</title>
+        <meta name="description" content="Empowering students with industry-ready skills and academic excellence at Dr. SNS Rajalakshmi College of Arts and Science.">
         
         <!-- Tailwind CSS -->
         <script src="https://cdn.tailwindcss.com"></script>
@@ -28,14 +28,14 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
             html { scroll-behavior: smooth; }
             
             .gradient-bg {
-                background: linear-gradient(-45deg, #dc2626, #ea580c, #f97316, #fb923c);
+                background: linear-gradient(-45deg, #a0b81c, #B0CB1F, #829a13, #94ad1a);
                 background-size: 400% 400%;
                 animation: gradient 15s ease infinite;
             }
             
             /* Gradient Text Effect */
             .gradient-text {
-                background: linear-gradient(135deg, #ea580c 0%, #dc2626 50%, #f97316 100%);
+                background: linear-gradient(135deg, #B0CB1F 0%, #a0b81c 50%, #829a13 100%);
                 -webkit-background-clip: text;
                 -webkit-text-fill-color: transparent;
                 background-clip: text;
@@ -50,7 +50,7 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
             
             /* Softer Hero Gradients */
             .hero-gradient-warm {
-                background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 25%, #fed7aa 50%, #fdba74 75%, #fb923c 100%);
+                background: linear-gradient(135deg, #f7fee7 0%, #ecfccb 25%, #d9f99d 50%, #bef264 75%, #a3e635 100%);
             }
             
             .hero-gradient-cool {
@@ -239,12 +239,10 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
     </head>
     <body class="antialiased bg-gray-50">
         
-        <!-- Hanging Tag 1: CBSE -->
-        <div class="fixed top-[22%] right-0 z-50 swing">
-            <div class="bg-gradient-to-br from-green-600 to-emerald-600 text-white px-4 py-6 rounded-l-2xl shadow-2xl">
-                <span class="font-extrabold text-sm uppercase tracking-widest" style="writing-mode: vertical-rl; text-orientation: mixed; letter-spacing: 0.2em;">CBSE</span>
+        <!-- Hanging Tag 1: Autonomous Status -->
+            <div class="bg-gradient-to-br from-[#B0CB1F] to-green-600 text-white px-4 py-6 rounded-l-2xl shadow-2xl">
+                <span class="font-extrabold text-sm uppercase tracking-widest" style="writing-mode: vertical-rl; text-orientation: mixed; letter-spacing: 0.2em;">AUTONOMOUS</span>
             </div>
-        </div>
         
         <!-- Hanging Tag 2: Brochure -->
         <div class="fixed top-[36%] right-0 z-50 swing" style="animation-delay: 0.3s;">
@@ -256,7 +254,7 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
         
         <!-- Floating CTA Button (Mobile) -->
         <div class="fixed bottom-6 left-6 z-50 lg:hidden">
-            <a href="/admissions" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-4 rounded-full shadow-2xl flex items-center space-x-2 pulse-slow">
+            <a href="/admissions" class="bg-[#B0CB1F] hover:bg-green-600 text-white px-6 py-4 rounded-full shadow-2xl flex items-center space-x-2 pulse-slow">
                 <i class="fas fa-pen-to-square"></i>
                 <span class="font-bold">Apply Now</span>
             </a>
@@ -267,71 +265,69 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex justify-between items-center h-20">
                     <a href="/" class="flex items-center space-x-3">
-                        <img src="/static/images/Logo.png" alt="SNS Academy Logo" class="h-16 w-auto">
+                        <img src="/static/images/Logo.png" alt="Dr. SNS Rajalakshmi CAS Logo" class="h-16 w-auto">
                         <div>
-                            <h1 class="text-xl font-bold text-gray-900">SNS Academy</h1>
-                            <p class="text-xs text-gray-500">Design Thinking School</p>
+                            <h1 class="text-xl font-bold text-gray-900 leading-tight">Dr. SNS Rajalakshmi College of Arts and Science</h1>
                         </div>
                     </a>
                     
                     <div class="hidden md:flex items-center space-x-6">
-                        <a href="/" class="${activePage === 'home' ? 'text-orange-600 font-bold' : 'text-gray-700 hover:text-orange-600'} font-medium">Home</a>
+                        <a href="/" class="${activePage === 'home' ? 'text-[#B0CB1F] font-bold' : 'text-gray-700 hover:text-[#B0CB1F]'} font-medium">Home</a>
                         
                         <!-- Academics Dropdown -->
                         <div class="relative group">
-                            <button class="${activePage.startsWith('academics') || activePage === 'stanford-pathway' ? 'text-orange-600 font-bold' : 'text-gray-700 hover:text-orange-600'} font-medium flex items-center">
-                                Academics <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            <button class="${activePage.startsWith('programmes') || activePage === 'stanford-pathway' ? 'text-[#B0CB1F] font-bold' : 'text-gray-700 hover:text-[#B0CB1F]'} font-medium flex items-center">
+                                Programmes <i class="fas fa-chevron-down ml-1 text-xs"></i>
                             </button>
                             <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg py-2 w-64 mt-0 z-50">
-                                <a href="/academics/pre-primary" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Pre-Primary (Pre-KG, LKG, UKG)</a>
-                                <a href="/academics/primary" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Primary (Grades 1-5)</a>
-                                <a href="/academics/middle" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Middle School (Grades 6-8)</a>
-                                <a href="/academics/secondary" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Secondary & Senior Secondary (Grades 9-12)</a>
+                                <a href="/programmes/ug.html" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Undergraduate (UG)</a>
+                                <a href="/programmes/pg.html" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Postgraduate (PG)</a>
+                                <a href="/programmes/research.html" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Research (M.Phil/Ph.D)</a>
                                 <div class="border-t my-2"></div>
-                                <a href="/stanford-pathway" class="block px-4 py-2 hover:bg-orange-50 text-gray-700 font-semibold">
-                                    <i class="fas fa-university text-orange-600 mr-2"></i>Pathway to Stanford
+                                <a href="/stanford-pathway" class="block px-4 py-2 hover:bg-green-50 text-gray-700 font-semibold">
+                                    <i class="fas fa-university text-[#B0CB1F] mr-2"></i>Pathway to Stanford
                                 </a>
                             </div>
                         </div>
                         
                         <!-- Infrastructure Dropdown -->
                         <div class="relative group">
-                            <button class="${['facilities', 'gallery', 'transport'].includes(activePage) ? 'text-orange-600 font-bold' : 'text-gray-700 hover:text-orange-600'} font-medium flex items-center">
-                                Infrastructure <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            <button class="${['facilities', 'gallery', 'transport'].includes(activePage) ? 'text-[#B0CB1F] font-bold' : 'text-gray-700 hover:text-[#B0CB1F]'} font-medium flex items-center">
+                                Campus <i class="fas fa-chevron-down ml-1 text-xs"></i>
                             </button>
                             <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg py-2 w-48 mt-0 z-50">
-                                <a href="/facilities" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Facilities</a>
-                                <a href="/gallery" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Gallery</a>
-                                <a href="/transport" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Transport</a>
+                                <a href="/facilities" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Facilities</a>
+                                <a href="/gallery" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Gallery</a>
+                                <a href="/transport" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Transport</a>
                             </div>
                         </div>
                         
                         <!-- Beyond Academics Dropdown -->
                         <div class="relative group">
-                            <button class="${['sports-clubs', 'innovation', 'events', 'success-stories'].includes(activePage) ? 'text-orange-600 font-bold' : 'text-gray-700 hover:text-orange-600'} font-medium flex items-center">
-                                Beyond Academics <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            <button class="${['sports-clubs', 'innovation', 'events', 'success-stories'].includes(activePage) ? 'text-[#B0CB1F] font-bold' : 'text-gray-700 hover:text-[#B0CB1F]'} font-medium flex items-center">
+                                Student Life <i class="fas fa-chevron-down ml-1 text-xs"></i>
                             </button>
                             <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg py-2 w-56 mt-0 z-50">
-                                <a href="/sports-clubs" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Sports & Clubs</a>
-                                <a href="/innovation" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Innovation Hub</a>
-                                <a href="/events" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Events & Celebrations</a>
-                                <a href="/success-stories" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Success Stories</a>
+                                <a href="/sports-clubs" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Sports & Clubs</a>
+                                <a href="/innovation" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Innovation Hub</a>
+                                <a href="/events" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Events & Celebrations</a>
+                                <a href="/success-stories" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Success Stories</a>
                             </div>
                         </div>
                         
                         <!-- Meet Us Dropdown -->
                         <div class="relative group">
-                            <button class="${['about', 'contact', 'mandatory-disclosure'].includes(activePage) ? 'text-orange-600 font-bold' : 'text-gray-700 hover:text-orange-600'} font-medium flex items-center">
-                                Meet Us <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            <button class="${['about', 'contact', 'mandatory-disclosure'].includes(activePage) ? 'text-[#B0CB1F] font-bold' : 'text-gray-700 hover:text-[#B0CB1F]'} font-medium flex items-center">
+                                Connect <i class="fas fa-chevron-down ml-1 text-xs"></i>
                             </button>
                             <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg py-2 w-56 mt-0 z-50">
-                                <a href="/about" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">About Us</a>
-                                <a href="/contact" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Contact Us</a>
-                                <a href="/mandatory-disclosure" class="block px-4 py-2 hover:bg-orange-50 text-gray-700">Mandatory Disclosure</a>
+                                <a href="/about" class="block px-4 py-2 hover:bg-green-50 text-gray-700">About Us</a>
+                                <a href="/contact" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Contact Us</a>
+                                <a href="/mandatory-disclosure" class="block px-4 py-2 hover:bg-green-50 text-gray-700">Mandatory Disclosure</a>
                             </div>
                         </div>
                         
-                        <a href="/admissions" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-lg font-bold transition">
+                        <a href="/admissions" class="bg-[#B0CB1F] hover:bg-green-600 text-white px-6 py-3 rounded-lg font-bold transition">
                             Apply Now <i class="fas fa-arrow-right ml-2"></i>
                         </a>
                     </div>
@@ -345,63 +341,62 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
             <!-- Mobile Menu -->
             <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
                 <div class="px-4 py-4 space-y-3">
-                    <a href="/" class="block text-gray-700 hover:text-orange-600 font-medium py-2">Home</a>
+                    <a href="/" class="block text-gray-700 hover:text-[#B0CB1F] font-medium py-2">Home</a>
                     
                     <!-- Academics -->
                     <div>
-                        <button class="w-full text-left text-gray-700 hover:text-orange-600 font-medium py-2 flex justify-between items-center" onclick="document.getElementById('mobile-academics').classList.toggle('hidden')">
-                            Academics <i class="fas fa-chevron-down"></i>
+                        <button class="w-full text-left text-gray-700 hover:text-[#B0CB1F] font-medium py-2 flex justify-between items-center" onclick="document.getElementById('mobile-academics').classList.toggle('hidden')">
+                            Programmes <i class="fas fa-chevron-down"></i>
                         </button>
                         <div id="mobile-academics" class="hidden pl-4 space-y-2 mt-2">
-                            <a href="/academics/pre-primary" class="block text-gray-600 hover:text-orange-600 py-1">Pre-Primary (Pre-KG, LKG, UKG)</a>
-                            <a href="/academics/primary" class="block text-gray-600 hover:text-orange-600 py-1">Primary (Grades 1-5)</a>
-                            <a href="/academics/middle" class="block text-gray-600 hover:text-orange-600 py-1">Middle School (Grades 6-8)</a>
-                            <a href="/academics/secondary" class="block text-gray-600 hover:text-orange-600 py-1">Secondary & Senior Secondary (Grades 9-12)</a>
+                            <a href="/programmes/ug.html" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Undergraduate (UG)</a>
+                            <a href="/programmes/pg.html" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Postgraduate (PG)</a>
+                            <a href="/programmes/research.html" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Research (M.Phil/Ph.D)</a>
                             <div class="border-t my-2"></div>
-                            <a href="/stanford-pathway" class="block text-gray-600 hover:text-orange-600 py-1 font-semibold">
-                                <i class="fas fa-university text-orange-600 mr-2"></i>Pathway to Stanford
+                            <a href="/stanford-pathway" class="block text-gray-600 hover:text-[#B0CB1F] py-1 font-semibold">
+                                <i class="fas fa-university text-[#B0CB1F] mr-2"></i>Pathway to Stanford
                             </a>
                         </div>
                     </div>
                     
                     <!-- Infrastructure -->
                     <div>
-                        <button class="w-full text-left text-gray-700 hover:text-orange-600 font-medium py-2 flex justify-between items-center" onclick="document.getElementById('mobile-infrastructure').classList.toggle('hidden')">
-                            Infrastructure <i class="fas fa-chevron-down"></i>
+                        <button class="w-full text-left text-gray-700 hover:text-[#B0CB1F] font-medium py-2 flex justify-between items-center" onclick="document.getElementById('mobile-infrastructure').classList.toggle('hidden')">
+                            Campus <i class="fas fa-chevron-down"></i>
                         </button>
                         <div id="mobile-infrastructure" class="hidden pl-4 space-y-2 mt-2">
-                            <a href="/facilities" class="block text-gray-600 hover:text-orange-600 py-1">Facilities</a>
-                            <a href="/gallery" class="block text-gray-600 hover:text-orange-600 py-1">Gallery</a>
-                            <a href="/transport" class="block text-gray-600 hover:text-orange-600 py-1">Transport</a>
+                            <a href="/facilities" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Facilities</a>
+                            <a href="/gallery" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Gallery</a>
+                            <a href="/transport" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Transport</a>
                         </div>
                     </div>
                     
                     <!-- Beyond Academics -->
                     <div>
-                        <button class="w-full text-left text-gray-700 hover:text-orange-600 font-medium py-2 flex justify-between items-center" onclick="document.getElementById('mobile-beyond').classList.toggle('hidden')">
-                            Beyond Academics <i class="fas fa-chevron-down"></i>
+                        <button class="w-full text-left text-gray-700 hover:text-[#B0CB1F] font-medium py-2 flex justify-between items-center" onclick="document.getElementById('mobile-beyond').classList.toggle('hidden')">
+                            Student Life <i class="fas fa-chevron-down"></i>
                         </button>
                         <div id="mobile-beyond" class="hidden pl-4 space-y-2 mt-2">
-                            <a href="/sports-clubs" class="block text-gray-600 hover:text-orange-600 py-1">Sports & Clubs</a>
-                            <a href="/innovation" class="block text-gray-600 hover:text-orange-600 py-1">Innovation Hub</a>
-                            <a href="/events" class="block text-gray-600 hover:text-orange-600 py-1">Events & Celebrations</a>
-                            <a href="/success-stories" class="block text-gray-600 hover:text-orange-600 py-1">Success Stories</a>
+                            <a href="/sports-clubs" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Sports & Clubs</a>
+                            <a href="/innovation" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Innovation Hub</a>
+                            <a href="/events" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Events & Celebrations</a>
+                            <a href="/success-stories" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Success Stories</a>
                         </div>
                     </div>
                     
                     <!-- Meet Us -->
                     <div>
-                        <button class="w-full text-left text-gray-700 hover:text-orange-600 font-medium py-2 flex justify-between items-center" onclick="document.getElementById('mobile-meetus').classList.toggle('hidden')">
-                            Meet Us <i class="fas fa-chevron-down"></i>
+                        <button class="w-full text-left text-gray-700 hover:text-[#B0CB1F] font-medium py-2 flex justify-between items-center" onclick="document.getElementById('mobile-meetus').classList.toggle('hidden')">
+                            Connect <i class="fas fa-chevron-down"></i>
                         </button>
                         <div id="mobile-meetus" class="hidden pl-4 space-y-2 mt-2">
-                            <a href="/about" class="block text-gray-600 hover:text-orange-600 py-1">About Us</a>
-                            <a href="/contact" class="block text-gray-600 hover:text-orange-600 py-1">Contact Us</a>
-                            <a href="/mandatory-disclosure" class="block text-gray-600 hover:text-orange-600 py-1">Mandatory Disclosure</a>
+                            <a href="/about" class="block text-gray-600 hover:text-[#B0CB1F] py-1">About Us</a>
+                            <a href="/contact" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Contact Us</a>
+                            <a href="/mandatory-disclosure" class="block text-gray-600 hover:text-[#B0CB1F] py-1">Mandatory Disclosure</a>
                         </div>
                     </div>
                     
-                    <a href="/admissions" class="block bg-orange-500 text-white text-center px-6 py-3 rounded-lg font-bold">
+                    <a href="/admissions" class="block bg-[#B0CB1F] text-white text-center px-6 py-3 rounded-lg font-bold">
                         Apply Now <i class="fas fa-arrow-right ml-2"></i>
                     </a>
                 </div>
@@ -417,15 +412,14 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
                 <div class="grid md:grid-cols-4 gap-8 mb-8">
                     <div>
                         <div class="flex items-center space-x-3 mb-4">
-                            <img src="/static/images/Logo.png" alt="SNS Academy Logo" class="h-12 w-auto bg-white rounded p-1">
+                            <img src="/static/images/Logo.png" alt="Dr. SNS Rajalakshmi College Logo" class="h-12 w-auto bg-white rounded p-1">
                             <div>
-                                <h3 class="text-white font-bold">SNS Academy</h3>
-                                <p class="text-xs">Design Thinking School</p>
+                                <h3 class="text-white font-bold leading-tight">Dr. SNS Rajalakshmi College of Arts and Science</h3>
                             </div>
                         </div>
                         <p class="text-sm leading-relaxed">
-                            CBSE Affiliation: 1930610<br>
-                            Established: 2014<br>
+                            Accredited by NAAC<br>
+                            Established: 1999<br>
                             Coimbatore, Tamil Nadu
                         </p>
                     </div>
@@ -449,37 +443,36 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
                     </div>
                     
                     <div>
-                        <h4 class="text-white font-bold mb-4">Academics</h4>
+                        <h4 class="text-white font-bold mb-4">Programmes</h4>
                         <ul class="space-y-2 text-sm">
-                            <li><a href="/academics/pre-primary" class="hover:text-white transition">Pre-Primary</a></li>
-                            <li><a href="/academics/primary" class="hover:text-white transition">Primary</a></li>
-                            <li><a href="/academics/middle" class="hover:text-white transition">Middle School</a></li>
-                            <li><a href="/academics/secondary" class="hover:text-white transition">Secondary & Senior Secondary</a></li>
+                            <li><a href="/programmes/ug.html" class="hover:text-white transition">Undergraduate (UG)</a></li>
+                            <li><a href="/programmes/pg.html" class="hover:text-white transition">Postgraduate (PG)</a></li>
+                            <li><a href="/programmes/research.html" class="hover:text-white transition">Research</a></li>
                             <li><a href="/stanford-pathway" class="hover:text-white transition">Pathway to Stanford</a></li>
-                            <li><a href="/mandatory-disclosure" class="hover:text-white transition">Mandatory Disclosure</a></li>
+                            <li><a href="/mandatory-disclosure" class="hover:text-white transition">Institutional Disclosure</a></li>
                         </ul>
                     </div>
                     
                     <div>
                         <h4 class="text-white font-bold mb-4">Connect</h4>
                         <ul class="space-y-2 text-sm mb-4">
-                            <li><i class="fas fa-map-marker-alt mr-2"></i>SNS Academy,<br />Thudiyalur - Saravanampatti Road,<br />Vellakinar Post,<br />Coimbatore - 641029.</li>
-                            <li><a href="tel:+919629937861" class="hover:text-white transition"><i class="fas fa-phone mr-2"></i>Admission: +91 96299 37861</a></li>
-                            <li><a href="tel:+917530093730" class="hover:text-white transition"><i class="fas fa-phone mr-2"></i>Landline: +91 75300 93730</a></li>
-                            <li><a href="mailto:info@snsacademy.org" class="hover:text-white transition"><i class="fas fa-envelope mr-2"></i>info@snsacademy.org</a></li>
-                            <li><a href="mailto:job@snsgroups.com" class="hover:text-white transition"><i class="fas fa-briefcase mr-2"></i>Career: job@snsgroups.com</a></li>
+                            <li><i class="fas fa-map-marker-alt mr-2 text-[#B0CB1F]"></i>538, Thudiyalur - Saravanampatti Road,<br />Vellakinar Post,<br />Coimbatore - 641029.</li>
+                            <li><a href="tel:+919629937861" class="hover:text-white transition"><i class="fas fa-phone mr-2 text-[#B0CB1F]"></i>Admission: +91 96299 37861</a></li>
+                            <li><a href="tel:+917530093730" class="hover:text-white transition"><i class="fas fa-phone mr-2 text-[#B0CB1F]"></i>Landline: +91 75300 93730</a></li>
+                            <li><a href="mailto:office@snsrcas.ac.in" class="hover:text-white transition"><i class="fas fa-envelope mr-2 text-[#B0CB1F]"></i>office@snsrcas.ac.in</a></li>
+                            <li><a href="mailto:job@snsgroups.com" class="hover:text-white transition"><i class="fas fa-briefcase mr-2 text-[#B0CB1F]"></i>Career: job@snsgroups.com</a></li>
                         </ul>
                         <div class="flex space-x-3">
-                            <a href="https://www.facebook.com/snsinstitutions" target="_blank" class="w-10 h-10 bg-gray-800 hover:bg-orange-600 rounded-lg flex items-center justify-center transition">
+                            <a href="https://www.facebook.com/snsinstitutions" target="_blank" class="w-10 h-10 bg-gray-800 hover:bg-[#B0CB1F] rounded-lg flex items-center justify-center transition">
                                 <i class="fab fa-facebook-f"></i>
                             </a>
-                            <a href="https://www.instagram.com/snsacademyorg" target="_blank" class="w-10 h-10 bg-gray-800 hover:bg-orange-600 rounded-lg flex items-center justify-center transition">
+                            <a href="https://www.instagram.com/snsacademyorg" target="_blank" class="w-10 h-10 bg-gray-800 hover:bg-[#B0CB1F] rounded-lg flex items-center justify-center transition">
                                 <i class="fab fa-instagram"></i>
                             </a>
-                            <a href="https://www.youtube.com/@snsinstitutions" target="_blank" class="w-10 h-10 bg-gray-800 hover:bg-orange-600 rounded-lg flex items-center justify-center transition">
+                            <a href="https://www.youtube.com/@snsinstitutions" target="_blank" class="w-10 h-10 bg-gray-800 hover:bg-[#B0CB1F] rounded-lg flex items-center justify-center transition">
                                 <i class="fab fa-youtube"></i>
                             </a>
-                            <a href="https://www.linkedin.com/school/snsinstitutions/" target="_blank" class="w-10 h-10 bg-gray-800 hover:bg-orange-600 rounded-lg flex items-center justify-center transition">
+                            <a href="https://www.linkedin.com/school/snsinstitutions/" target="_blank" class="w-10 h-10 bg-gray-800 hover:bg-[#B0CB1F] rounded-lg flex items-center justify-center transition">
                                 <i class="fab fa-linkedin-in"></i>
                             </a>
                         </div>
@@ -487,10 +480,10 @@ export const Layout = (content: string, title: string, activePage: string = 'hom
                 </div>
                 
                 <div class="border-t border-gray-800 pt-8 text-center text-sm">
-                    <p>&copy; 2026 SNS Academy. All rights reserved.</p>
-                    <p class="mt-2 text-orange-400 font-semibold">Redesigning Common Minds | We are Design Thinkers</p>
+                    <p>&copy; 2026 Dr. SNS Rajalakshmi College of Arts and Science. All rights reserved.</p>
+                    <p class="mt-2 text-[#B0CB1F] font-semibold">Redesigning Common Minds | We are Design Thinkers</p>
                     <p class="mt-1 text-xs">SNS Core Value: Sincerity, Nobility, Service</p>
-                    <p class="mt-3 text-orange-400 font-bold"><i class="fas fa-headset mr-2"></i>Helpline: 95644 23456</p>
+                    <p class="mt-3 text-[#B0CB1F] font-bold"><i class="fas fa-headset mr-2"></i>Helpline: 95644 23456</p>
                 </div>
             </div>
         </footer>

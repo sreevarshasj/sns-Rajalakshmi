@@ -1,257 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
 
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
+<head>
+    <meta charset="UTF-8">
     <link rel="icon" type="image/png" href="../static/images/Favicon.png">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Mandatory Disclosure | SNS Academy - Design Thinking CBSE School Coimbatore</title>
-        <meta name="description" content="SNS Academy - India's first Design Thinking CBSE school in Coimbatore. Nursery to Grade XII with world-class facilities.">
-        
-        <!-- Tailwind CSS -->
-        <script src="https://cdn.tailwindcss.com"></script>
-        
-        <!-- Font Awesome -->
-        <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
-        
-        <!-- Google Fonts -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
-        
-        <style>
-            * { font-family: 'Inter', sans-serif; }
-            h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
-            html { scroll-behavior: smooth; }
-            
-            .gradient-bg {
-                background: linear-gradient(-45deg, #dc2626, #ea580c, #f97316, #fb923c);
-                background-size: 400% 400%;
-                animation: gradient 15s ease infinite;
-            }
-            
-            /* Gradient Text Effect */
-            .gradient-text {
-                background: linear-gradient(135deg, #ea580c 0%, #dc2626 50%, #f97316 100%);
-                -webkit-background-clip: text;
-                -webkit-text-fill-color: transparent;
-                background-clip: text;
-            }
-            
-            .gradient-text-blue {
-                background: linear-gradient(135deg, #3b82f6 0%, #2563eb 50%, #1d4ed8 100%);
-                -webkit-background-clip: text;
-                -webkit-text-fill-color: transparent;
-                background-clip: text;
-            }
-            
-            /* Softer Hero Gradients */
-            .hero-gradient-warm {
-                background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 25%, #fed7aa 50%, #fdba74 75%, #fb923c 100%);
-            }
-            
-            .hero-gradient-cool {
-                background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 25%, #bfdbfe 50%, #93c5fd 75%, #60a5fa 100%);
-            }
-            
-            /* Better Card Shadows */
-            .card-shadow-sm {
-                box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
-            }
-            
-            .card-shadow {
-                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-            }
-            
-            .card-shadow-lg {
-                box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-            }
-            
-            .card-shadow-xl {
-                box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-            }
-            
-            @keyframes gradient {
-                0% { background-position: 0% 50%; }
-                50% { background-position: 100% 50%; }
-                100% { background-position: 0% 50%; }
-            }
-            
-            .float {
-                animation: float 6s ease-in-out infinite;
-            }
-            
-            @keyframes float {
-                0%, 100% { transform: translateY(0px); }
-                50% { transform: translateY(-20px); }
-            }
-            
-            .card-hover {
-                transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            }
-            
-            .card-hover:hover {
-                transform: translateY(-10px) scale(1.02);
-                box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
-            }
-            
-            .pulse-slow {
-                animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-            }
-            
-            @keyframes swing {
-                0%, 100% { transform: rotate(-3deg); }
-                50% { transform: rotate(3deg); }
-            }
-            
-            .swing {
-                animation: swing 2s ease-in-out infinite;
-                transform-origin: top center;
-            }
-            
-            /* Badge/Tag Styles */
-            .badge-glow {
-                box-shadow: 0 0 20px rgba(251, 146, 60, 0.5);
-                animation: glow 2s ease-in-out infinite;
-            }
-            
-            @keyframes glow {
-                0%, 100% { box-shadow: 0 0 20px rgba(251, 146, 60, 0.5); }
-                50% { box-shadow: 0 0 30px rgba(251, 146, 60, 0.8); }
-            }
-            
-            /* Smooth Transitions */
-            .transition-smooth {
-                transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            }
-            
-            /* Better Line Heights */
-            body {
-                line-height: 1.6;
-            }
-            
-            h1 { line-height: 1.2; letter-spacing: -0.02em; }
-            h2 { line-height: 1.3; letter-spacing: -0.01em; }
-            h3 { line-height: 1.4; }
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institutional Disclosures | Dr. SNS Rajalakshmi College of Arts and Science (Autonomous)</title>
+    <meta name="description"
+        content="Mandatory institutional disclosures and accreditations for Dr. SNS Rajalakshmi College of Arts and Science (Autonomous). Transparency and excellence in higher education.">
 
-            /* WhatsApp Floating Button */
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(-45deg, #a0b81c, #B0CB1F, #829a13, #94ad1a);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+
+        /* Gradient Text Effect */
+        .gradient-text {
+            background: linear-gradient(135deg, #B0CB1F 0%, #a0b81c 50%, #829a13 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gradient-text-blue {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 50%, #1d4ed8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Softer Hero Gradients */
+        .hero-gradient-warm {
+            background: linear-gradient(135deg, #f7fee7 0%, #ecfccb 25%, #d9f99d 50%, #bef264 75%, #a3e635 100%);
+        }
+
+        .hero-gradient-cool {
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 25%, #bfdbfe 50%, #93c5fd 75%, #60a5fa 100%);
+        }
+
+        /* Better Card Shadows */
+        .card-shadow-sm {
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+        }
+
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        .card-shadow-lg {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .card-shadow-xl {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        @keyframes gradient {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes swing {
+
+            0%,
+            100% {
+                transform: rotate(-3deg);
+            }
+
+            50% {
+                transform: rotate(3deg);
+            }
+        }
+
+        .swing {
+            animation: swing 2s ease-in-out infinite;
+            transform-origin: top center;
+        }
+
+        /* Badge/Tag Styles */
+        .badge-glow {
+            box-shadow: 0 0 20px rgba(176, 203, 31, 0.5);
+            animation: glow 2s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 20px rgba(176, 203, 31, 0.5);
+            }
+
+            50% {
+                box-shadow: 0 0 30px rgba(176, 203, 31, 0.8);
+            }
+        }
+
+        /* Smooth Transitions */
+        .transition-smooth {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Better Line Heights */
+        body {
+            line-height: 1.6;
+        }
+
+        h1 {
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            line-height: 1.4;
+        }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 32px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            animation: pulse-whatsapp 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1) translateY(-5px);
+            background-color: #128c7e;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            color: white;
+        }
+
+        /* Instagram Floating Button */
+        .instagram-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 110px;
+            right: 40px;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: #FFF;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 32px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            animation: pulse-instagram 2s infinite;
+        }
+
+        .instagram-float:hover {
+            transform: scale(1.1) translateY(-5px);
+            background: linear-gradient(45deg, #e6683c 0%, #dc2743 25%, #cc2366 50%, #bc1888 75%, #f09433 100%);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            color: white;
+        }
+
+        @keyframes pulse-whatsapp {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        @keyframes pulse-instagram {
+            0% {
+                box-shadow: 0 0 0 0 rgba(225, 48, 108, 0.5);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(225, 48, 108, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(225, 48, 108, 0);
+            }
+        }
+
+        @media screen and (max-width: 768px) {
             .whatsapp-float {
-                position: fixed;
-                width: 60px;
-                height: 60px;
-                bottom: 40px;
-                right: 40px;
-                background-color: #25d366;
-                color: #FFF;
-                border-radius: 50%;
-                text-align: center;
-                font-size: 32px;
-                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-                z-index: 1000;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                text-decoration: none;
-                transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-                animation: pulse-whatsapp 2s infinite;
+                width: 50px;
+                height: 50px;
+                bottom: 25px;
+                right: 25px;
+                font-size: 28px;
             }
 
-            .whatsapp-float:hover {
-                transform: scale(1.1) translateY(-5px);
-                background-color: #128c7e;
-                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-                color: white;
-            }
-
-            /* Instagram Floating Button */
             .instagram-float {
-                position: fixed;
-                width: 60px;
-                height: 60px;
-                bottom: 110px;
-                right: 40px;
-                background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-                color: #FFF;
-                border-radius: 50%;
-                text-align: center;
-                font-size: 32px;
-                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-                z-index: 1000;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                text-decoration: none;
-                transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-                animation: pulse-instagram 2s infinite;
+                width: 50px;
+                height: 50px;
+                bottom: 85px;
+                right: 25px;
+                font-size: 28px;
             }
-
-            .instagram-float:hover {
-                transform: scale(1.1) translateY(-5px);
-                background: linear-gradient(45deg, #e6683c 0%, #dc2743 25%, #cc2366 50%, #bc1888 75%, #f09433 100%);
-                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-                color: white;
-            }
-
-            @keyframes pulse-whatsapp {
-                0% {
-                    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
-                }
-                70% {
-                    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
-                }
-                100% {
-                    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
-                }
-            }
-
-            @keyframes pulse-instagram {
-                0% {
-                    box-shadow: 0 0 0 0 rgba(225, 48, 108, 0.5);
-                }
-                70% {
-                    box-shadow: 0 0 0 15px rgba(225, 48, 108, 0);
-                }
-                100% {
-                    box-shadow: 0 0 0 0 rgba(225, 48, 108, 0);
-                }
-            }
-
-            @media screen and (max-width: 768px) {
-                .whatsapp-float {
-                    width: 50px;
-                    height: 50px;
-                    bottom: 25px;
-                    right: 25px;
-                    font-size: 28px;
-                }
-                .instagram-float {
-                    width: 50px;
-                    height: 50px;
-                    bottom: 85px;
-                    right: 25px;
-                    font-size: 28px;
-                }
-            }
-        </style>
-        <script src="/static/js/components.js" defer></script>
+        }
+    </style>
+    <script src="/static/js/components.js" defer></script>
 </head>
-    <body class="antialiased bg-gray-50">
-        
-        <app-header></app-header>
 
-        <!-- Content -->
-        
-    
+<body class="antialiased bg-gray-50">
+
+    <app-header></app-header>
+
+    <!-- Content -->
+
+
     <section class="relative h-[40vh] min-h-[400px] flex items-center justify-center text-white overflow-hidden">
         <!-- Background Image -->
         <div class="absolute inset-0 z-0">
             <img src="/static/images/hero.png" alt="Mandatory Public Disclosure" class="w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30"></div>
         </div>
-        
+
         <!-- Content -->
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            
+
             <nav class="mb-6">
                 <div class="flex items-center justify-center space-x-2 text-sm text-white/80">
                     <a href="/" class="hover:text-white transition">Home</a>
@@ -259,32 +320,33 @@
                     <span class="text-white">Mandatory Disclosure</span>
                 </div>
             </nav>
-            
-            
-            <h1 class="text-4xl lg:text-6xl font-extrabold mb-6 leading-tight">Mandatory Public Disclosure</h1>
-            <p class="text-xl lg:text-2xl text-white/90 max-w-4xl mx-auto leading-relaxed">APPENDIX - IX | As per CBSE Guidelines</p>
-            
+
+
+            <h1 class="text-4xl lg:text-6xl font-extrabold mb-6 leading-tight">Institutional Disclosures</h1>
+            <p class="text-xl lg:text-2xl text-white/90 max-w-4xl mx-auto leading-relaxed">As per UGC and University
+                Guidelines</p>
+
             <!-- Decorative Element -->
             <div class="mt-8 flex justify-center">
-                <div class="w-24 h-1 bg-orange-500 rounded-full"></div>
+                <div class="w-24 h-1 bg-#B0CB1F rounded-full"></div>
             </div>
         </div>
-        
+
         <!-- Scroll Indicator -->
         <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
             <i class="fas fa-chevron-down text-white/60 text-2xl"></i>
         </div>
     </section>
-    
+
 
     <!-- A: General Information -->
     <section class="py-12 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="text-3xl font-bold mb-8 text-gray-900">A. General Information</h2>
-            
+
             <div class="overflow-x-auto">
                 <table class="w-full border-collapse border border-gray-300">
-                    <thead class="bg-orange-100">
+                    <thead class="bg-green-50 text-green-800">
                         <tr>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">SL NO.</th>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">INFORMATION</th>
@@ -294,23 +356,26 @@
                     <tbody>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">1</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">NAME OF THE SCHOOL</td>
-                            <td class="border border-gray-300 px-4 py-3">SNS ACADEMY</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">NAME OF THE INSTITUTION</td>
+                            <td class="border border-gray-300 px-4 py-3">DR. SNS RAJALAKSHMI COLLEGE OF ARTS AND SCIENCE
+                                (AUTONOMOUS)</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">2</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">AFFILIATION NO.</td>
-                            <td class="border border-gray-300 px-4 py-3">1930610</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">UNIVERSITY AFFILIATION</td>
+                            <td class="border border-gray-300 px-4 py-3">BHARATHIAR UNIVERSITY</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">3</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">SCHOOL CODE</td>
-                            <td class="border border-gray-300 px-4 py-3">55513</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">INSTITUTION CODE</td>
+                            <td class="border border-gray-300 px-4 py-3">AUTONOMOUS STATUS SINCE 2011</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">4</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">COMPLETE ADDRESS WITH PIN CODE</td>
-                            <td class="border border-gray-300 px-4 py-3">538, Thudiyalur-Saravanampatti Road, Vellakinar Post, Coimbatore - 641029, Tamil Nadu</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">COMPLETE ADDRESS WITH PIN CODE
+                            </td>
+                            <td class="border border-gray-300 px-4 py-3">538, Thudiyalur-Saravanampatti Road, Vellakinar
+                                Post, Coimbatore - 641029, Tamil Nadu</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">5</td>
@@ -324,13 +389,15 @@
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">7</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">SCHOOL EMAIL ID</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="mailto:office@snsacademy.org" class="text-orange-600 hover:underline">office@snsacademy.org</a></td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">INSTITUTION EMAIL ID</td>
+                            <td class="border border-gray-300 px-4 py-3"><a href="mailto:office@snsrcas.ac.in"
+                                    class="text-[#B0CB1F] hover:underline">office@snsrcas.ac.in</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">8</td>
                             <td class="border border-gray-300 px-4 py-3 font-semibold">CONTACT DETAILS</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="tel:+919629937861" class="text-orange-600 hover:underline">+91 96299 37861</a></td>
+                            <td class="border border-gray-300 px-4 py-3"><a href="tel:+919629937861"
+                                    class="text-[#B0CB1F] hover:underline">+91 96299 37861</a></td>
                         </tr>
                     </tbody>
                 </table>
@@ -342,10 +409,10 @@
     <section class="py-12 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="text-3xl font-bold mb-8 text-gray-900">B. Documents and Information</h2>
-            
+
             <div class="overflow-x-auto">
                 <table class="w-full border-collapse border border-gray-300 bg-white">
-                    <thead class="bg-orange-100">
+                    <thead class="bg-green-50 text-green-800">
                         <tr>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">SL NO.</th>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">DOCUMENTS/INFORMATION</th>
@@ -355,50 +422,74 @@
                     <tbody>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">1</td>
-                            <td class="border border-gray-300 px-4 py-3">Copies of Affiliation/Upgradation Letter and Recent Extension of Affiliation</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/affiliationUpgradation/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3">Copies of Affiliation/Upgradation Letter and
+                                Recent Extension of Affiliation</td>
+                            <td class="border border-gray-300 px-4 py-3"><a
+                                    href="https://snsacademy.org/affiliationUpgradation/" target="_blank"
+                                    class="text-[#B0CB1F] hover:underline font-semibold">View Document</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">2</td>
-                            <td class="border border-gray-300 px-4 py-3">Copies of Trust Registration/Renewal Certificate</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/TRUST_DEED/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3">Copies of Trust Registration/Renewal
+                                Certificate</td>
+                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/TRUST_DEED/"
+                                    target="_blank" class="text-[#B0CB1F] hover:underline font-semibold">View
+                                    Document</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">3</td>
-                            <td class="border border-gray-300 px-4 py-3">Copy of No Objection Certificate (NOC) Issued by State Govt.</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/noc/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3">Copy of No Objection Certificate (NOC) Issued
+                                by State Govt.</td>
+                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/noc/"
+                                    target="_blank" class="text-[#B0CB1F] hover:underline font-semibold">View
+                                    Document</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">4</td>
-                            <td class="border border-gray-300 px-4 py-3">Copies of Recognition Certificate Under RTE Act, 2009</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/recognitionCertificate/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3">Copies of Recognition Certificate Under RTE
+                                Act, 2009</td>
+                            <td class="border border-gray-300 px-4 py-3"><a
+                                    href="https://snsacademy.org/recognitionCertificate/" target="_blank"
+                                    class="text-[#B0CB1F] hover:underline font-semibold">View Document</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">5</td>
                             <td class="border border-gray-300 px-4 py-3">Copy of Valid Building Safety Certificate</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://cbse.snsacademy.org/Building%20Safety%20certificate.pdf" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3"><a
+                                    href="https://cbse.snsacademy.org/Building%20Safety%20certificate.pdf"
+                                    target="_blank" class="text-[#B0CB1F] hover:underline font-semibold">View
+                                    Document</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">6</td>
                             <td class="border border-gray-300 px-4 py-3">Copy of Valid Fire Safety Certificate</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/FireSafetyCertificate/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3"><a
+                                    href="https://snsacademy.org/FireSafetyCertificate/" target="_blank"
+                                    class="text-[#B0CB1F] hover:underline font-semibold">View Document</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">7</td>
                             <td class="border border-gray-300 px-4 py-3">Copy of DEO Certificate / Self Certificate</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/SelfCertification/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3"><a
+                                    href="https://snsacademy.org/SelfCertification/" target="_blank"
+                                    class="text-[#B0CB1F] hover:underline font-semibold">View Document</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">8</td>
-                            <td class="border border-gray-300 px-4 py-3">Copies of Valid Water, Health and Sanitation Certificates</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/WaterHealthSanitationCertificates/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3">Copies of Valid Water, Health and Sanitation
+                                Certificates</td>
+                            <td class="border border-gray-300 px-4 py-3"><a
+                                    href="https://snsacademy.org/WaterHealthSanitationCertificates/" target="_blank"
+                                    class="text-[#B0CB1F] hover:underline font-semibold">View Document</a></td>
                         </tr>
                     </tbody>
                 </table>
             </div>
-            
+
             <div class="mt-6 bg-yellow-50 border-l-4 border-yellow-500 p-4">
-                <p class="text-sm text-gray-700"><strong>NOTE:</strong> The school uploads self-attested copies of above listed documents by Chairman/Manager/Secretary and Principal. If it is noticed at a later stage that uploaded documents are not genuine, the school shall be liable for action as per norms.</p>
+                <p class="text-sm text-gray-700"><strong>NOTE:</strong> The institution maintains high standards of
+                    transparency. All registered documents are available for inspection by competent authorities and
+                    stakeholders.</p>
             </div>
         </div>
     </section>
@@ -407,10 +498,10 @@
     <section class="py-12 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="text-3xl font-bold mb-8 text-gray-900">C. Result and Academics</h2>
-            
+
             <div class="overflow-x-auto mb-8">
                 <table class="w-full border-collapse border border-gray-300">
-                    <thead class="bg-orange-100">
+                    <thead class="bg-green-50 text-green-800">
                         <tr>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">SL NO.</th>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">DOCUMENTS/INFORMATION</th>
@@ -421,110 +512,36 @@
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">1</td>
                             <td class="border border-gray-300 px-4 py-3 font-semibold">Fee Structure of the School</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/FeeStructure/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/FeeStructure/"
+                                    target="_blank" class="text-[#B0CB1F] hover:underline font-semibold">View
+                                    Document</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">2</td>
                             <td class="border border-gray-300 px-4 py-3 font-semibold">Annual Academic Calendar</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/AcademicCalender/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3"><a
+                                    href="https://snsacademy.org/AcademicCalender/" target="_blank"
+                                    class="text-[#B0CB1F] hover:underline font-semibold">View Document</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">3</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">List of School Management Committee (SMC)</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/SchoolManagementCommittee/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">Governing Body / Management
+                                Details</td>
+                            <td class="border border-gray-300 px-4 py-3"><a href="/about"
+                                    class="text-[#B0CB1F] hover:underline font-semibold">View Details</a></td>
                         </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">4</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">List of Parents Teachers Association (PTA) Members</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/ParentsTeachersAssociation/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">5</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">Last Three-Year Result of Board Examination</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://snsacademy.org/Three-YearResult/" target="_blank" class="text-orange-600 hover:underline font-semibold">View Document</a></td>
-                        </tr>
-                    </tbody>
-                </table>
+                        <!-- Removed Board Exam Sections -->
             </div>
-
-            <h3 class="text-2xl font-bold mb-6 text-gray-900">CBSE Board Results - Class X</h3>
-            <div class="overflow-x-auto mb-8">
-                <table class="w-full border-collapse border border-gray-300">
-                    <thead class="bg-green-100">
-                        <tr>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Year</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Registered Students</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Students Passed</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Pass Percentage</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">2021-2022</td>
-                            <td class="border border-gray-300 px-4 py-3">30</td>
-                            <td class="border border-gray-300 px-4 py-3">30</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">2022-2023</td>
-                            <td class="border border-gray-300 px-4 py-3">40</td>
-                            <td class="border border-gray-300 px-4 py-3">40</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">2023-2024</td>
-                            <td class="border border-gray-300 px-4 py-3">53</td>
-                            <td class="border border-gray-300 px-4 py-3">53</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <h3 class="text-2xl font-bold mb-6 text-gray-900">CBSE Board Results - Class XII</h3>
-            <div class="overflow-x-auto">
-                <table class="w-full border-collapse border border-gray-300">
-                    <thead class="bg-blue-100">
-                        <tr>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Year</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Registered Students</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Students Passed</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Pass Percentage</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">2021-2022</td>
-                            <td class="border border-gray-300 px-4 py-3">42</td>
-                            <td class="border border-gray-300 px-4 py-3">42</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">2022-2023</td>
-                            <td class="border border-gray-300 px-4 py-3">49</td>
-                            <td class="border border-gray-300 px-4 py-3">49</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">2023-2024</td>
-                            <td class="border border-gray-300 px-4 py-3">37</td>
-                            <td class="border border-gray-300 px-4 py-3">37</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
     </section>
 
     <!-- D: Staff (Teaching) -->
     <section class="py-12 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="text-3xl font-bold mb-8 text-gray-900">D. Staff (Teaching)</h2>
-            
+
             <div class="overflow-x-auto">
                 <table class="w-full border-collapse border border-gray-300 bg-white">
-                    <thead class="bg-orange-100">
+                    <thead class="bg-green-50 text-green-800">
                         <tr>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">SL NO.</th>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">INFORMATION</th>
@@ -542,10 +559,9 @@
                             <td class="border border-gray-300 px-4 py-3 font-semibold">Total Number of Teachers</td>
                             <td class="border border-gray-300 px-4 py-3">
                                 <div class="space-y-1">
-                                    <div><strong>Total:</strong> 54</div>
-                                    <div>PGT (Post Graduate Teachers): 14</div>
-                                    <div>TGT (Trained Graduate Teachers): 18</div>
-                                    <div>PRT (Primary Teachers): 22</div>
+                                    <div><strong>Total:</strong> 150+ Full-time Faculty</div>
+                                    <div>Doctoral Degree Holders: 45+</div>
+                                    <div>Masters Degree Holders: 100+</div>
                                 </div>
                             </td>
                         </tr>
@@ -561,7 +577,8 @@
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">5</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">Details of Counsellor and Wellness Teacher</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">Details of Counsellor and
+                                Wellness Teacher</td>
                             <td class="border border-gray-300 px-4 py-3">1</td>
                         </tr>
                     </tbody>
@@ -570,14 +587,14 @@
         </div>
     </section>
 
-    <!-- E: School Infrastructure -->
+    <!-- E: Institution Infrastructure -->
     <section class="py-12 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-3xl font-bold mb-8 text-gray-900">E. School Infrastructure</h2>
-            
+            <h2 class="text-3xl font-bold mb-8 text-gray-900">E. Institution Infrastructure</h2>
+
             <div class="overflow-x-auto">
                 <table class="w-full border-collapse border border-gray-300">
-                    <thead class="bg-orange-100">
+                    <thead class="bg-green-50 text-green-800">
                         <tr>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">SL NO.</th>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">INFORMATION</th>
@@ -587,23 +604,27 @@
                     <tbody>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">1</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">Total Campus Area (in sq mtr)</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">Total Campus Area (in sq mtr)
+                            </td>
                             <td class="border border-gray-300 px-4 py-3">9,176 sq mtr</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">2</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">No. and Size of Classrooms (in sq mtr)</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">No. and Size of Classrooms (in sq
+                                mtr)</td>
                             <td class="border border-gray-300 px-4 py-3">36 Classrooms | 589 sq mtr</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">3</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">No. and Size of Laboratories including Computer Labs (in sq mtr)</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">No. and Size of Laboratories
+                                including Computer Labs (in sq mtr)</td>
                             <td class="border border-gray-300 px-4 py-3">5 Laboratories | 669 sq mtr</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">4</td>
                             <td class="border border-gray-300 px-4 py-3 font-semibold">Internet Facility</td>
-                            <td class="border border-gray-300 px-4 py-3"><span class="text-green-600 font-bold">YES</span></td>
+                            <td class="border border-gray-300 px-4 py-3"><span
+                                    class="text-green-600 font-bold">YES</span></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">5</td>
@@ -617,8 +638,10 @@
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">7</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">YouTube Video of School Inspection</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="https://youtu.be/rrJq-eqWxSc" target="_blank" class="text-orange-600 hover:underline font-semibold">Watch Video</a></td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">Virtual Campus Tour</td>
+                            <td class="border border-gray-300 px-4 py-3"><a href="https://youtu.be/rrJq-eqWxSc"
+                                    target="_blank" class="text-[#B0CB1F] hover:underline font-semibold">Watch Video</a>
+                            </td>
                         </tr>
                     </tbody>
                 </table>
@@ -630,16 +653,17 @@
     <section class="py-12 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="text-3xl font-bold mb-8 text-gray-900">F. SARAS</h2>
-            
+
             <div class="bg-white rounded-xl shadow-lg p-8">
                 <div class="flex items-center justify-between">
                     <div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">Complete Mandatory Disclosure PDF</h3>
-                        <p class="text-gray-600">Download the complete mandatory disclosure document as per CBSE guidelines</p>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Institutional Accreditations</h3>
+                        <p class="text-gray-600">Details of NAAC, NIRF, and other national accreditations</p>
                     </div>
-                    <a href="https://snsacademy.org/MandatoryDisclosurePDF/" target="_blank" class="bg-orange-600 hover:bg-orange-700 text-white px-6 py-3 rounded-lg font-bold transition inline-flex items-center">
-                        <i class="fas fa-download mr-2"></i>
-                        Download PDF
+                    <a href="#"
+                        class="bg-[#B0CB1F] hover:bg-green-700 text-white px-6 py-3 rounded-lg font-bold transition inline-flex items-center">
+                        <i class="fas fa-file-alt mr-2"></i>
+                        View Certificates
                     </a>
                 </div>
             </div>
@@ -647,25 +671,28 @@
     </section>
 
     <!-- CTA -->
-    <section class="py-16 bg-gradient-to-r from-orange-600 to-red-600 text-white">
+    <section class="py-16 bg-gradient-to-r from-green-600 to-[#B0CB1F] text-white">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 class="text-3xl font-bold mb-4">Questions About Our Disclosures?</h2>
-            <p class="text-xl mb-8">Contact our office for any queries regarding mandatory disclosures and documentation</p>
+            <p class="text-xl mb-8">Contact our office for any queries regarding mandatory disclosures and documentation
+            </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="/contact" class="bg-white text-orange-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-bold transition">
+                <a href="/contact"
+                    class="bg-white text-green-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-bold transition">
                     <i class="fas fa-envelope mr-2"></i>
                     Contact Us
                 </a>
-                <a href="tel:+919629937861" class="bg-white/20 hover:bg-white/30 text-white px-8 py-3 rounded-lg font-bold transition">
+                <a href="tel:+919629937861"
+                    class="bg-white/20 hover:bg-white/30 text-white px-8 py-3 rounded-lg font-bold transition">
                     <i class="fas fa-phone mr-2"></i>
                     Call: +91 96299 37861
                 </a>
             </div>
         </div>
     </section>
-  
 
-        <app-footer></app-footer>
-    </body>
-    </html>
-  
+
+    <app-footer></app-footer>
+</body>
+
+</html>

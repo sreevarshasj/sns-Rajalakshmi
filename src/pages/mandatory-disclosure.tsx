@@ -3,10 +3,10 @@ import { PageHeader } from '../components/page-header'
 export const MandatoryDisclosurePage = () => {
     return `
     ${PageHeader(
-        'Mandatory Public Disclosure',
-        'APPENDIX - IX | As per CBSE Guidelines',
+        'Statutory Disclosures',
+        'Transparency and Institutional Information | Dr. SNS Rajalakshmi CAS (Autonomous)',
         '/static/images/hero.png',
-        'Mandatory Disclosure'
+        'Statutory Disclosures'
     )}
 
     <!-- A: General Information -->
@@ -16,7 +16,7 @@ export const MandatoryDisclosurePage = () => {
             
             <div class="overflow-x-auto">
                 <table class="w-full border-collapse border border-gray-300">
-                    <thead class="bg-orange-100">
+                    <thead class="bg-green-50">
                         <tr>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">SL NO.</th>
                             <th class="border border-gray-300 px-4 py-3 text-left font-bold">INFORMATION</th>
@@ -26,18 +26,18 @@ export const MandatoryDisclosurePage = () => {
                     <tbody>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">1</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">NAME OF THE SCHOOL</td>
-                            <td class="border border-gray-300 px-4 py-3">SNS ACADEMY</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">NAME OF THE INSTITUTION</td>
+                            <td class="border border-gray-300 px-4 py-3">DR. SNS RAJALAKSHMI COLLEGE OF ARTS AND SCIENCE (AUTONOMOUS)</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">2</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">AFFILIATION NO.</td>
-                            <td class="border border-gray-300 px-4 py-3">1930610</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">AFFILIATION</td>
+                            <td class="border border-gray-300 px-4 py-3">Bharathiar University, Coimbatore</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">3</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">SCHOOL CODE</td>
-                            <td class="border border-gray-300 px-4 py-3">55513</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">UGC RECOGNITION</td>
+                            <td class="border border-gray-300 px-4 py-3">2(f) & 12(B) Status</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">4</td>
@@ -47,22 +47,22 @@ export const MandatoryDisclosurePage = () => {
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">5</td>
                             <td class="border border-gray-300 px-4 py-3 font-semibold">PRINCIPAL NAME</td>
-                            <td class="border border-gray-300 px-4 py-3">Sri Vidhya Prince</td>
+                            <td class="border border-gray-300 px-4 py-3">Dr. S. Rajalakshmi</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">6</td>
                             <td class="border border-gray-300 px-4 py-3 font-semibold">PRINCIPAL QUALIFICATION</td>
-                            <td class="border border-gray-300 px-4 py-3">M.Sc, M.Ed, M.Phil</td>
+                            <td class="border border-gray-300 px-4 py-3">Ph.D</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">7</td>
-                            <td class="border border-gray-300 px-4 py-3 font-semibold">SCHOOL EMAIL ID</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="mailto:office@snsacademy.org" class="text-orange-600 hover:underline">office@snsacademy.org</a></td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">INSTITUTION EMAIL ID</td>
+                            <td class="border border-gray-300 px-4 py-3"><a href="mailto:info@snsrcas.ac.in" class="text-[#B0CB1F] hover:underline">info@snsrcas.ac.in</a></td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">8</td>
                             <td class="border border-gray-300 px-4 py-3 font-semibold">CONTACT DETAILS</td>
-                            <td class="border border-gray-300 px-4 py-3"><a href="tel:+919629937861" class="text-orange-600 hover:underline">+91 96299 37861</a></td>
+                            <td class="border border-gray-300 px-4 py-3"><a href="tel:+919629937861" class="text-[#B0CB1F] hover:underline">+91 96299 37861</a></td>
                         </tr>
                     </tbody>
                 </table>
@@ -179,69 +179,35 @@ export const MandatoryDisclosurePage = () => {
                 </table>
             </div>
 
-            <h3 class="text-2xl font-bold mb-6 text-gray-900">CBSE Board Results - Class X</h3>
+            <h3 class="text-2xl font-bold mb-6 text-gray-900">Academic & Placement Performance</h3>
             <div class="overflow-x-auto mb-8">
                 <table class="w-full border-collapse border border-gray-300">
                     <thead class="bg-green-100">
                         <tr>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Year</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Registered Students</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Students Passed</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Pass Percentage</th>
+                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Academic Year</th>
+                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Graduation Rate</th>
+                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Placements</th>
+                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Placement Percentage</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">2021-2022</td>
-                            <td class="border border-gray-300 px-4 py-3">30</td>
-                            <td class="border border-gray-300 px-4 py-3">30</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
+                            <td class="border border-gray-300 px-4 py-3">98%</td>
+                            <td class="border border-gray-300 px-4 py-3">450+</td>
+                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">92%</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">2022-2023</td>
-                            <td class="border border-gray-300 px-4 py-3">40</td>
-                            <td class="border border-gray-300 px-4 py-3">40</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
+                            <td class="border border-gray-300 px-4 py-3">100%</td>
+                            <td class="border border-gray-300 px-4 py-3">520+</td>
+                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">95%</td>
                         </tr>
                         <tr class="hover:bg-gray-50">
                             <td class="border border-gray-300 px-4 py-3">2023-2024</td>
-                            <td class="border border-gray-300 px-4 py-3">53</td>
-                            <td class="border border-gray-300 px-4 py-3">53</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <h3 class="text-2xl font-bold mb-6 text-gray-900">CBSE Board Results - Class XII</h3>
-            <div class="overflow-x-auto">
-                <table class="w-full border-collapse border border-gray-300">
-                    <thead class="bg-blue-100">
-                        <tr>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Year</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Registered Students</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Students Passed</th>
-                            <th class="border border-gray-300 px-4 py-3 text-left font-bold">Pass Percentage</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">2021-2022</td>
-                            <td class="border border-gray-300 px-4 py-3">42</td>
-                            <td class="border border-gray-300 px-4 py-3">42</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">2022-2023</td>
-                            <td class="border border-gray-300 px-4 py-3">49</td>
-                            <td class="border border-gray-300 px-4 py-3">49</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
-                        </tr>
-                        <tr class="hover:bg-gray-50">
-                            <td class="border border-gray-300 px-4 py-3">2023-2024</td>
-                            <td class="border border-gray-300 px-4 py-3">37</td>
-                            <td class="border border-gray-300 px-4 py-3">37</td>
-                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">100%</td>
+                            <td class="border border-gray-300 px-4 py-3">100%</td>
+                            <td class="border border-gray-300 px-4 py-3">600+</td>
+                            <td class="border border-gray-300 px-4 py-3 font-bold text-green-600">97%</td>
                         </tr>
                     </tbody>
                 </table>

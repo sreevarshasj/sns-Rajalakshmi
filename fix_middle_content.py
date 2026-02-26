@@ -120,6 +120,6 @@ def update_file(filepath):
     with open(filepath, 'w', encoding='utf-8') as f:
         f.write(content)
     print(f"Updated {filepath}")
-
+  
 update_file('academics/middle/index.html')
 update_file('src/pages/academics.tsx')

@@ -3,8 +3,8 @@ import { PageHeader } from '../components/page-header'
 export const StanfordPathwayPage = () => {
     return `
     ${PageHeader(
-        'Your Pathway to Stanford', 
-        'We equip students with our patented GenAI-powered Design Thinking framework and the mindset to excel at elite universities worldwide', 
+        'Your Pathway to Stanford',
+        'We equip students with our patented GenAI-powered Design Thinking framework and the mindset to excel at elite universities worldwide',
         '/static/images/stanford_workshop.jpg',
         'Stanford Pathway'
     )}
@@ -14,9 +14,9 @@ export const StanfordPathwayPage = () => {
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-2 gap-16 items-center">
                 <div class="relative">
-                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-orange-100 rounded-full mix-blend-multiply filter blur-xl opacity-70"></div>
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-green-100 rounded-full mix-blend-multiply filter blur-xl opacity-70"></div>
                      <div class="rounded-2xl overflow-hidden shadow-2xl relative">
-                        <img src="/static/images/SNS Academy Web/Stanford-Trained Faculty.png" alt="Stanford Trained Faculty" class="w-full h-full object-cover">
+                        <img src="/static/images/SNS Academy Web/Stanford-Trained Faculty.png" alt="Stanford-Trained Faculty @ Dr. SNS Rajalakshmi CAS" class="w-full h-full object-cover">
                         <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-8">
                             <p class="text-white font-bold text-lg">World-Class Mentorship</p>
                             <p class="text-gray-300 text-sm">Direct guidance from industry experts</p>
@@ -80,31 +80,31 @@ export const StanfordPathwayPage = () => {
             <div class="space-y-12">
                 <!-- Stage 1 -->
                  <div class="bg-white rounded-3xl p-8 lg:p-12 shadow-sm border border-gray-100 hover:shadow-xl transition duration-300 relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-64 h-64 bg-orange-50 rounded-bl-full -mr-16 -mt-16 opacity-50"></div>
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-green-50 rounded-bl-full -mr-16 -mt-16 opacity-50"></div>
                     <div class="grid md:grid-cols-12 gap-8 relative z-10">
                         <div class="md:col-span-4">
-                            <div class="inline-block bg-orange-100 text-orange-700 px-4 py-1 rounded-full text-sm font-bold mb-4">Stage 1</div>
+                            <div class="inline-block bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-bold mb-4">Stage 1</div>
                             <h3 class="text-3xl font-bold text-gray-900 mb-2">Foundation Stage</h3>
-                            <p class="text-lg text-gray-500 font-medium mb-6">Nursery - Grade 5</p>
+                            <p class="text-lg text-gray-500 font-medium mb-6">Undergraduate Programmes</p>
                             <p class="text-gray-600 leading-relaxed">
-                                Sparking curiosity and wonder through play-based discovery and initial project-based learning.
+                                Building core technical competency and research foundations through hands-on project-based learning.
                             </p>
                         </div>
                         <div class="md:col-span-8 grid sm:grid-cols-2 gap-8 border-t md:border-t-0 md:border-l border-gray-100 pt-8 md:pt-0 md:pl-8">
                             <div>
-                                <h4 class="font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-bullseye text-orange-600 mr-2"></i> Objectives</h4>
+                                <h4 class="font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-bullseye text-[#B0CB1F] mr-2"></i> Objectives</h4>
                                 <ul class="space-y-3 text-gray-600 text-sm">
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-orange-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Curiosity & Wonder Development</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-orange-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Creative Thinking & Exploration</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-orange-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Collaboration & Communication</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-[#B0CB1F] rounded-full mt-2 mr-2 flex-shrink-0"></span>Technical Competency Development</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-[#B0CB1F] rounded-full mt-2 mr-2 flex-shrink-0"></span>Research Methodology Exploration</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-[#B0CB1F] rounded-full mt-2 mr-2 flex-shrink-0"></span>Professional Communication</li>
                                 </ul>
                             </div>
                             <div>
-                                <h4 class="font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-cogs text-orange-600 mr-2"></i> Methods</h4>
+                                <h4 class="font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-cogs text-[#B0CB1F] mr-2"></i> Methods</h4>
                                 <ul class="space-y-3 text-gray-600 text-sm">
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-orange-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Project-Based Learning</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-orange-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Storytelling & Creative Arts</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-orange-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Hands-On STEM Activities</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-[#B0CB1F] rounded-full mt-2 mr-2 flex-shrink-0"></span>Industry-Linked Projects</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-[#B0CB1F] rounded-full mt-2 mr-2 flex-shrink-0"></span>Design Thinking Workshops</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-[#B0CB1F] rounded-full mt-2 mr-2 flex-shrink-0"></span>Corporate Mentorship</li>
                                 </ul>
                             </div>
                         </div>
@@ -117,60 +117,27 @@ export const StanfordPathwayPage = () => {
                      <div class="grid md:grid-cols-12 gap-8 relative z-10">
                         <div class="md:col-span-4">
                             <div class="inline-block bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-bold mb-4">Stage 2</div>
-                            <h3 class="text-3xl font-bold text-gray-900 mb-2">Building Stage</h3>
-                            <p class="text-lg text-gray-500 font-medium mb-6">Grades 6 - 8</p>
+                            <h3 class="text-3xl font-bold text-gray-900 mb-2">Excellence Stage</h3>
+                            <p class="text-lg text-gray-500 font-medium mb-6">Postgraduate & Research</p>
                             <p class="text-gray-600 leading-relaxed">
-                                Mastering the frameworks of innovation and applying critical thinking to real-world challenges.
+                                Accelerating towards global careers with advanced specializations, startups, and intensive industry exposure.
                             </p>
                         </div>
                         <div class="md:col-span-8 grid sm:grid-cols-2 gap-8 border-t md:border-t-0 md:border-l border-gray-100 pt-8 md:pt-0 md:pl-8">
                             <div>
                                 <h4 class="font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-bullseye text-blue-600 mr-2"></i> Objectives</h4>
                                 <ul class="space-y-3 text-gray-600 text-sm">
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Design Thinking Framework Mastery</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Critical Thinking & Analysis</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Leadership & Teamwork</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Global Career Readiness</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Entrepreneurial Venture Creation</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Advanced Research Publications</li>
                                 </ul>
                             </div>
                             <div>
                                 <h4 class="font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-cogs text-blue-600 mr-2"></i> Methods</h4>
                                 <ul class="space-y-3 text-gray-600 text-sm">
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Stanford Design Challenges</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Innovation Labs & Prototyping</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Hackathons & Competitions</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Stage 3 -->
-                <div class="bg-white rounded-3xl p-8 lg:p-12 shadow-sm border border-gray-100 hover:shadow-xl transition duration-300 relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-64 h-64 bg-red-50 rounded-bl-full -mr-16 -mt-16 opacity-50"></div>
-                     <div class="grid md:grid-cols-12 gap-8 relative z-10">
-                        <div class="md:col-span-4">
-                            <div class="inline-block bg-red-100 text-red-700 px-4 py-1 rounded-full text-sm font-bold mb-4">Stage 3</div>
-                            <h3 class="text-3xl font-bold text-gray-900 mb-2">Excellence Stage</h3>
-                            <p class="text-lg text-gray-500 font-medium mb-6">Grades 9 - 12</p>
-                            <p class="text-gray-600 leading-relaxed">
-                                Accelerating towards global success with advanced research, startups, and elite university preparation.
-                            </p>
-                        </div>
-                        <div class="md:col-span-8 grid sm:grid-cols-2 gap-8 border-t md:border-t-0 md:border-l border-gray-100 pt-8 md:pt-0 md:pl-8">
-                            <div>
-                                <h4 class="font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-bullseye text-red-600 mr-2"></i> Objectives</h4>
-                                <ul class="space-y-3 text-gray-600 text-sm">
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-red-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Advanced Research & Innovation</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-red-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Entrepreneurial Mindset</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-red-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Global Competency</li>
-                                </ul>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-cogs text-red-600 mr-2"></i> Methods</h4>
-                                <ul class="space-y-3 text-gray-600 text-sm">
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-red-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Real-World Startup Projects</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-red-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Patents & Publications</li>
-                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-red-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Alumni Mentorship</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>IIM-Mentored Leadership Roles</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Incubation Center Support</li>
+                                    <li class="flex items-start"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 mr-2 flex-shrink-0"></span>Global Internship Programs</li>
                                 </ul>
                             </div>
                         </div>
@@ -289,7 +256,7 @@ export const StanfordPathwayPage = () => {
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
             <h2 class="text-4xl lg:text-5xl font-bold mb-6 text-gray-900">Begin Your Stanford Pathway Today</h2>
             <p class="text-xl lg:text-2xl mb-12 text-gray-600 font-light max-w-2xl mx-auto">
-                Join India's first Design Thinking CBSE school and get trained by industry experts to achieve your global dreams.
+                Join India's first Design Thinking higher education institution and get trained by industry experts to achieve your global dreams.
             </p>
             <div class="flex flex-col sm:flex-row gap-6 justify-center">
                 <a href="/admissions" class="inline-flex items-center justify-center bg-orange-600 text-white hover:bg-orange-700 px-10 py-4 rounded-full font-bold text-lg shadow-xl hover:shadow-2xl transition transform hover:-translate-y-1">

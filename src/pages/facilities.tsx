@@ -3,20 +3,20 @@ import { PageHeader } from '../components/page-header'
 export const FacilitiesPage = () => {
     return `
     ${PageHeader(
-        'World-Class Infrastructure', 
-        'Everything your child needs for holistic development under one roof—unlocking their potential at the SPINE Activity Center', 
+        'Institutional Infrastructure',
+        'World-class facilities designed for academic excellence and holistic student development',
         '/static/images/hero5.png',
-        'Facilities'
+        'Infrastructure'
     )}
 
     <!-- SPINE Center -->
     <section class="py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <span class="text-orange-600 font-bold tracking-wider uppercase text-sm mb-2 block">Student Life</span>
+                <span class="text-[#B0CB1F] font-bold tracking-wider uppercase text-sm mb-2 block">Student Life</span>
                 <h2 class="text-4xl font-bold text-gray-900 mb-6">SNS SPINE Activity Center</h2>
                 <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                    A 5-level world-class activity center for sports, arts, entertainment, and wellness. 
+                    A world-class hub for sports, arts, and creative engagement, fostering innovation beyond the classroom.
                 </p>
             </div>
 
@@ -25,7 +25,7 @@ export const FacilitiesPage = () => {
                 <div class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500">
                     <div class="h-64 overflow-hidden relative">
                          <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition z-10"></div>
-                        <img src="/static/images/SNS Academy Web/Swim.png" alt="Swimming Pool" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                        <img src="/static/images/SNS Academy Web/Swim.png" alt="Institutional Sports Facilities @ Dr. SNS Rajalakshmi CAS" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
                     </div>
                     <div class="p-8 bg-white relative z-20">
                         <h3 class="text-2xl font-bold text-gray-900 mb-3">Swimming Pool</h3>
@@ -39,7 +39,7 @@ export const FacilitiesPage = () => {
                 <div class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500">
                     <div class="h-64 overflow-hidden relative">
                          <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition z-10"></div>
-                        <img src="/static/images/SNS Academy Web/Indoor.png" alt="Indoor Cricket Center" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                        <img src="/static/images/SNS Academy Web/Indoor.png" alt="Advanced Training Centers @ Dr. SNS Rajalakshmi CAS" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
                     </div>
                     <div class="p-8 bg-white relative z-20">
                         <h3 class="text-2xl font-bold text-gray-900 mb-3">Indoor Cricket</h3>
@@ -53,7 +53,7 @@ export const FacilitiesPage = () => {
                 <div class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500">
                     <div class="h-64 overflow-hidden relative">
                          <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition z-10"></div>
-                        <img src="/static/images/SNS Academy Web/Fitness.png" alt="Fitness Center" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                        <img src="/static/images/SNS Academy Web/Fitness.png" alt="Cardio & Strength Training @ Dr. SNS Rajalakshmi CAS" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
                     </div>
                     <div class="p-8 bg-white relative z-20">
                         <h3 class="text-2xl font-bold text-gray-900 mb-3">Fitness Center</h3>
@@ -67,7 +67,7 @@ export const FacilitiesPage = () => {
                 <div class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500">
                     <div class="h-64 overflow-hidden relative">
                          <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition z-10"></div>
-                        <img src="/static/images/SNS Academy Web/Music.png" alt="Music Studio" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                        <img src="/static/images/SNS Academy Web/Music.png" alt="Acoustic Music Studio @ Dr. SNS Rajalakshmi CAS" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
                     </div>
                     <div class="p-8 bg-white relative z-20">
                         <h3 class="text-2xl font-bold text-gray-900 mb-3">Music Studio</h3>
@@ -194,14 +194,14 @@ export const FacilitiesPage = () => {
     </section>
 
     <!-- CTA -->
-    <section class="py-20 bg-gradient-to-r from-pink-600 to-orange-600 text-white relative overflow-hidden">
+    <section class="py-20 bg-gradient-to-r from-green-600 to-[#B0CB1F] text-white relative overflow-hidden">
         <div class="absolute inset-0 bg-black/10"></div>
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
             <h2 class="text-4xl lg:text-5xl font-bold mb-6">Experience It In Person</h2>
             <p class="text-xl lg:text-2xl mb-10 text-white/90 font-light">
-                Words and pictures can only say so much. Schedule a visit to see our world-class campus.
+                Visit our campus to witness the state-of-the-art infrastructure that powers future leaders.
             </p>
-            <a href="/contact" class="bg-white text-pink-600 hover:bg-gray-100 px-10 py-5 rounded-xl font-bold text-xl shadow-xl transition transform hover:scale-105 inline-block">
+            <a href="/contact" class="bg-white text-[#B0CB1F] hover:bg-gray-100 px-10 py-5 rounded-xl font-bold text-xl shadow-xl transition transform hover:scale-105 inline-block">
                 Schedule Campus Tour
             </a>
         </div>
