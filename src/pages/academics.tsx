@@ -3,6 +3,33 @@ import { PageHeader } from '../components/page-header'
 import coursesData from '../data/courses.json'
 
 export const UGPage = () => {
+    const groups = [
+        {
+            name: "Management & Commerce",
+            icon: "fas fa-chart-line",
+            color: "bg-[#B0CB1F]",
+            courses: (coursesData.ug as any[]).filter(c => c.group === "Management & Commerce")
+        },
+        {
+            name: "Computing & IT",
+            icon: "fas fa-microchip",
+            color: "bg-[#B0CB1F]",
+            courses: (coursesData.ug as any[]).filter(c => c.group === "Computing & IT")
+        },
+        {
+            name: "Emerging Technologies",
+            icon: "fas fa-rocket",
+            color: "bg-[#B0CB1F]",
+            courses: (coursesData.ug as any[]).filter(c => c.group === "Emerging Technologies")
+        },
+        {
+            name: "Applied Sciences",
+            icon: "fas fa-palette",
+            color: "bg-[#B0CB1F]",
+            courses: (coursesData.ug as any[]).filter(c => c.group === "Applied Sciences")
+        }
+    ];
+
     return `
     ${PageHeader(
         'Undergraduate Programmes',
@@ -11,33 +38,53 @@ export const UGPage = () => {
         'Programmes / UG'
     )}
 
-    <!-- Programs Grid (generated from data) -->
+    <!-- Grouped Programs Layout -->
     <section class="py-24 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold text-gray-900 mb-6">Our UG Departments</h2>
-                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Innovative curriculum with Design Thinking at the core.</p>
+                <span class="text-[#B0CB1F] font-bold tracking-wider uppercase text-sm mb-2 block">Departments</span>
+                <h2 class="text-4xl font-extrabold text-gray-900 mb-6">Our UG Departments</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Innovative curriculum with Design Thinking at the core of all streams.</p>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
-                ${coursesData.ug.map((course: any) => `
-                    <a href="/programmes/ug/${course.slug}" class="bg-white rounded-2xl p-8 shadow-lg card-hover hover:-translate-y-1 transition duration-300">
-                        <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
-                            <i class="fas fa-book-open text-3xl text-green-600"></i>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                ${groups.map(group => `
+                    <div class="bg-white rounded-3xl p-10 shadow-xl border border-gray-100 flex flex-col h-full hover:shadow-2xl transition-all duration-500">
+                        <!-- Group Header -->
+                        <div class="flex items-center gap-6 mb-10">
+                            <div class="w-16 h-16 ${group.color} text-white rounded-2xl flex items-center justify-center shadow-lg shadow-green-200">
+                                <i class="${group.icon} text-3xl"></i>
+                            </div>
+                            <h3 class="text-3xl font-bold text-gray-900">${group.name}</h3>
                         </div>
-                        <h3 class="text-2xl font-bold text-gray-900 mb-4">${course.title}</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed text-sm">${course.tagline}</p>
-                    </a>
+                        
+                        <!-- Course List -->
+                        <div class="space-y-4 flex-grow">
+                            ${group.courses.map(course => `
+                                <a href="/programmes/ug/${course.slug}" class="flex items-center group/item hover:bg-gray-50 p-3 rounded-xl transition-all duration-300">
+                                    <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center mr-4 group-hover/item:bg-[#B0CB1F] transition-colors">
+                                        <i class="fas fa-check text-[#B0CB1F] group-hover/item:text-white text-[10px]"></i>
+                                    </div>
+                                    <span class="text-gray-700 font-medium group-hover/item:text-gray-900 transition-colors">${course.title}</span>
+                                </a>
+                            `).join('')}
+                        </div>
+                        
+                        ${group.name === "Applied Sciences" ? `
+                            <div class="mt-8 pt-6 border-t border-gray-100 italic text-gray-400 text-xs">
+                                * Subject to approval
+                            </div>
+                        ` : ''}
+                    </div>
                 `).join('')}
             </div>
         </div>
     </section>
 
-    <!-- Learning Methodology -->
+    <!-- Learning Methodology (same as before) -->
     <section class="py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid md:grid-cols-2 gap-16">
-                <!-- Design Thinking -->
                 <div class="bg-green-50 rounded-3xl p-10">
                     <div class="flex items-center mb-6">
                         <div class="w-14 h-14 bg-white rounded-xl flex items-center justify-center mr-4 shadow-sm">
@@ -64,7 +111,6 @@ export const UGPage = () => {
                     </ul>
                 </div>
 
-                <!-- Career Ready -->
                 <div class="bg-blue-50 rounded-3xl p-10">
                     <div class="flex items-center mb-6">
                         <div class="w-14 h-14 bg-white rounded-xl flex items-center justify-center mr-4 shadow-sm">
@@ -103,10 +149,10 @@ export const UGPage = () => {
                 Admissions are open for the 2026-27 UG programs at Dr. SNS Rajalakshmi CAS.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="/admissions" class="bg-white text-green-900 hover:bg-gray-100 px-10 py-4 rounded-full font-bold text-lg transition shadow-lg shrink-0">
+                <a href="/enquiry" class="bg-white text-green-900 hover:bg-gray-100 px-10 py-4 rounded-full font-bold text-lg transition shadow-lg shrink-0">
                     Apply Now
                 </a>
-                <a href="/contact" class="bg-green-800 border border-green-700 hover:bg-green-700 px-10 py-4 rounded-full font-bold text-lg transition shrink-0">
+                <a href="/enquiry" class="bg-green-800 border border-green-700 hover:bg-green-700 px-10 py-4 rounded-full font-bold text-lg transition shrink-0">
                     Enquire More
                 </a>
             </div>
@@ -134,12 +180,16 @@ export const PGPage = () => {
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
                 ${coursesData.pg.map((course: any) => `
-                    <a href="/programmes/pg/${course.slug}" class="bg-white rounded-2xl p-10 shadow-lg card-hover hover:-translate-y-1 transition duration-300">
-                        <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
+                    <a href="/programmes/pg/${course.slug}" class="bg-white rounded-2xl p-10 shadow-lg hover:shadow-2xl card-hover hover:-translate-y-2 transition duration-300 border border-gray-100 flex flex-col">
+                        <div class="w-16 h-16 bg-gradient-to-br from-purple-100 to-purple-50 rounded-2xl flex items-center justify-center mb-6 shadow-sm">
                             <i class="fas fa-book-open text-3xl text-purple-600"></i>
                         </div>
-                        <h3 class="text-2xl font-bold text-gray-900 mb-4">${course.title}</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">${course.tagline}</p>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 flex-grow">${course.title}</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed text-gray-700">${course.tagline}</p>
+                        <div class="flex items-center text-[#B0CB1F] font-semibold text-sm hover:text-green-600 transition mt-auto pt-4 border-t border-gray-100">
+                            <span>Explore Programme</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </div>
                     </a>
                 `).join('')}
             </div>
@@ -182,10 +232,10 @@ export const PGPage = () => {
                 Enhance your profile with specialized postgraduate degrees.
             </p>
              <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="/admissions" class="bg-white text-blue-900 hover:bg-gray-100 px-10 py-4 rounded-full font-bold text-lg transition shadow-lg shrink-0">
+                <a href="/enquiry" class="bg-white text-blue-900 hover:bg-gray-100 px-10 py-4 rounded-full font-bold text-lg transition shadow-lg shrink-0">
                     Apply for PG
                 </a>
-                <a href="/contact" class="bg-blue-800 border border-blue-700 hover:bg-blue-700 px-10 py-4 rounded-full font-bold text-lg transition shrink-0">
+                <a href="/enquiry" class="bg-blue-800 border border-blue-700 hover:bg-blue-700 px-10 py-4 rounded-full font-bold text-lg transition shrink-0">
                     Contact Faculty
                 </a>
             </div>
@@ -270,15 +320,44 @@ export const ResearchPage = () => {
     <section class="py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
+                <span class="text-[#B0CB1F] font-bold tracking-wider uppercase text-sm mb-2 block">Scholarly Pursuits</span>
                 <h2 class="text-4xl font-bold text-gray-900 mb-6">M.Phil Programmes</h2>
-                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Short research-focused courses with academic depth.</p>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Short research-focused courses with academic depth designed for scholars pursuing specialized research.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 ${coursesData.mphil.map((course: any) => `
-                    <a href="/programmes/mphil/${course.slug}" class="block bg-white rounded-2xl p-6 shadow-lg card-hover hover:-translate-y-1 transition duration-300">
-                        <h3 class="text-2xl font-semibold mb-2 text-gray-900">${course.title}</h3>
-                        <p class="text-sm text-gray-600 leading-relaxed mb-2">${course.description}</p>
-                        <p class="text-xs text-gray-500">${course.tagline}</p>
+                    <a href="/programmes/mphil/${course.slug}" class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl card-hover hover:-translate-y-2 transition-all duration-500 border border-gray-100 flex flex-col h-full group">
+                        <!-- Course Image -->
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="${course.image}" alt="${course.title}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        </div>
+                        
+                        <!-- Course Content -->
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-[#B0CB1F] transition-colors">${course.title}</h3>
+                            
+                            <!-- Description (2-3 lines as requested) -->
+                            <p class="text-gray-600 leading-relaxed mb-6 text-sm flex-grow line-clamp-3">
+                                ${course.description}
+                            </p>
+                            
+                            <!-- Info Tags -->
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="text-[10px] bg-green-50 text-green-700 px-3 py-1 rounded-full font-bold uppercase tracking-wider border border-green-100">
+                                    <i class="fas fa-clock mr-1"></i>${course.duration}
+                                </span>
+                                <span class="text-[10px] bg-blue-50 text-blue-700 px-3 py-1 rounded-full font-bold uppercase tracking-wider border border-blue-100">
+                                    <i class="fas fa-graduation-cap mr-1"></i>Research
+                                </span>
+                            </div>
+                            
+                            <!-- CTA -->
+                            <div class="flex items-center text-[#B0CB1F] font-bold text-sm hover:gap-3 transition-all pt-6 border-t border-gray-100">
+                                <span>View Course Details</span>
+                                <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                            </div>
+                        </div>
                     </a>
                 `).join('')}
             </div>
@@ -294,7 +373,7 @@ export const ResearchPage = () => {
                 Join our vibrant research community and work on transformative projects.
             </p>
              <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="/contact" class="bg-white text-green-900 hover:bg-gray-100 px-10 py-4 rounded-full font-bold text-lg transition shadow-lg shrink-0">
+                <a href="/enquiry" class="bg-white text-green-900 hover:bg-gray-100 px-10 py-4 rounded-full font-bold text-lg transition shadow-lg shrink-0">
                     Contact Research Cell
                 </a>
                 <a href="/mandatory-disclosure" class="bg-green-800 border border-green-700 hover:bg-green-700 px-10 py-4 rounded-full font-bold text-lg transition shrink-0">

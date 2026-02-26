@@ -9,6 +9,7 @@ import { FacilitiesPage } from './pages/facilities'
 import { InnovationPage, AboutPage, ContactPage, AdmissionsPage } from './pages/remaining'
 import { MandatoryDisclosurePage } from './pages/mandatory-disclosure'
 import { GalleryPage, SportsClubsPage, BrochurePage } from './pages/gallery-sports'
+import { EnquiryPage } from './pages/enquiry'
 import { TransportPage } from './pages/transport'
 import { EventsPage } from './pages/events'
 import { SuccessStoriesPage } from './pages/success-stories'
@@ -70,7 +71,7 @@ app.get('/programmes/:category/:slug', (c: Context) => {
         return c.html(Layout('<h1 class="text-center mt-32">Course not found</h1>', 'Not Found', `programmes-${category}`), 404)
     }
     return c.html(
-        Layout(CourseDetail(course), course.title, `programmes-${category}`, course.tagline),
+        Layout(CourseDetail(course), course.title, `programmes-${category}`, course.metaDescription),
     )
 })
 
@@ -107,6 +108,11 @@ app.get('/mandatory-disclosure', (c: Context) => {
 // Admissions Page
 app.get('/admissions', (c: Context) => {
     return c.html(Layout(AdmissionsPage(), 'Admissions', 'admissions'))
+})
+
+// Enquiry Page
+app.get('/enquiry', (c: Context) => {
+    return c.html(Layout(EnquiryPage(), 'Admission Enquiry', 'enquiry'))
 })
 
 // Gallery Page

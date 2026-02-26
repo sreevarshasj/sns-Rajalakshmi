@@ -810,21 +810,12 @@ export const ContactPage = () => {
 export const AdmissionsPage = () => {
     return `
     ${PageHeader(
-        'Admissions 2026-27',
-        'Your Future Begins Here',
+        'Admissions',
+        'Your gateway to a bright future. Join India\'s first college with a Design Thinking curriculum.',
         '/static/images/hero.png',
         'Admissions'
     )}
 
-    <section class="py-16 bg-white">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-center mb-12">Admission Process</h2>
-            <div class="space-y-8">
-                <div class="flex items-start">
-                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mr-6">
-                        <span class="text-2xl font-bold text-[#B0CB1F]">1</span>
-                    </div>
-                    <div>
                         <h3 class="text-2xl font-bold mb-2">Application</h3>
                         <p class="text-gray-700">Apply online or visit the campus to submit your application with required documents.</p>
                     </div>

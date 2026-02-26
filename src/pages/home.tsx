@@ -18,7 +18,7 @@ export const HomePage = () => {
                         <span class="text-sm font-semibold tracking-wide uppercase">Autonomous Institution | Re-accredited by NAAC with 'A' Grade</span>
                     </div>
                     
-                    <h1 class="text-2xl lg:text-3xl font-extrabold mb-6 leading-tight font-display">
+                    <h1 class="text-3xl lg:text-5xl font-extrabold mb-6 leading-tight font-display">
                         Empowering <br/>
                         <span class="text-[#B0CB1F]">Excellence</span>
                     </h1>

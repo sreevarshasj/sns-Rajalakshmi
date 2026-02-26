@@ -1,171 +1,635 @@
 {
   "ug": [
     {
+      "group": "Computing & IT",
       "slug": "bsc-computer-science",
       "title": "B.Sc Computer Science",
-      "tagline": "Learn programming, algorithms and system design.",
+      "tagline": "India's first Design Thinking integrated curriculum for future tech leaders.",
       "image": "/static/images/ug-cs.jpg",
-      "description": "A modern undergraduate programme that introduces students to core areas of computer science including programming, data structures, networking and software engineering.",
+      "description": "Redesigning Minds for Excellence. As the first Indian institute to implement a Design Thinking curriculum, our approach emphasizes creative problem-solving. This programme focuses on AI, machine learning, data science, and security within a structure divided into six semesters, ensuring both foundational knowledge and practical, industry-relevant skills.",
+      "metaDescription": "Explore B.Sc Computer Science at SNSRCAS. Design Thinking based curriculum focusing on AI, Cloud, and Software Engineering.",
       "syllabus": [
-        "Programming Fundamentals",
-        "Data Structures & Algorithms",
+        "Design Thinking",
+        "Python Programming",
+        "Data Structures",
+        "Web Development",
         "Database Management",
-        "Operating Systems",
-        "Web Technologies",
-        "Final Year Project"
+        "Cloud Computing"
       ],
       "careers": [
-        { "name": "Software Developer", "desc": "Build and maintain web/mobile applications at tech firms." },
-        { "name": "Data Analyst", "desc": "Interpret complex data sets to aid business decisions." },
-        { "name": "Cyber Security Analyst", "desc": "Protect organisations from cyber threats." },
-        { "name": "Cloud Engineer", "desc": "Deploy and manage cloud infrastructure." },
-        { "name": "Government Jobs", "desc": "Eligibility for IT officer roles in public sector." },
-        { "name": "Higher Studies (M.Sc/PhD)", "desc": "Pursue advanced degrees in specialised areas." }
+        {
+          "name": "Software Developer",
+          "desc": "Median salary ₹2.52 Lakhs p.a. (Source: Careers360)"
+        },
+        {
+          "name": "Data Analyst",
+          "desc": "Translate complex data into actionable business insights."
+        }
       ],
-      "eligibility": "10+2 with Mathematics or Computer Science.",
-      "duration": "3 years (6 semesters)",
-      "accreditation": "Affiliated to Bharathiar University, approved by UGC."
+      "eligibility": "10+2 with Mathematics",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
     },
     {
+      "group": "Computing & IT",
       "slug": "bca",
-      "title": "BCA",
-      "tagline": "A comprehensive degree in application development.",
+      "title": "BCA (Bachelor of Computer Applications)",
+      "tagline": "Mastering application development with a creative problem-solving approach.",
       "image": "/static/images/ug-bca.jpg",
-      "description": "Bachelor of Computer Applications focuses on software development, database management and networking. Ideal for students aiming for careers in IT and software engineering.",
+      "description": "BCA at SNSRCAS focuses on software development and database management through a Design Thinking lens. It prepares students for practical, industry-relevant skills in the IT sector.",
+      "metaDescription": "BCA at SNSRCAS. Specialized in application development, web technologies, and mobile commerce.",
       "syllabus": [
-        "Introduction to Programming",
-        "Object Oriented Programming",
-        "Web Development",
-        "Database Systems",
-        "Mobile App Development",
-        "Final Year Project"
+        "Application Development",
+        "Web Technologies",
+        "SQL & NoSQL",
+        "Software Engineering",
+        "Mobile App Development"
       ],
       "careers": [
-        { "name": "Application Developer", "desc": "Develop enterprise applications and mobile apps." },
-        { "name": "System Administrator", "desc": "Manage and configure organisational IT systems." },
-        { "name": "Quality Assurance Engineer", "desc": "Ensure software quality through testing." },
-        { "name": "Database Administrator", "desc": "Handle database setup and maintenance." },
-        { "name": "Government Jobs", "desc": "Qualifies for clerical and technical roles." },
-        { "name": "Higher Studies (MCA)", "desc": "Advance into postgraduate computer applications." }
+        {
+          "name": "Application Developer",
+          "desc": "Create user-centric mobile and web applications."
+        },
+        {
+          "name": "System Administrator",
+          "desc": "Manage secure IT networks for enterprises."
+        }
       ],
-      "eligibility": "10+2 with Mathematics.",
-      "duration": "3 years (6 semesters)",
-      "accreditation": "Affiliated to Bharathiar University."
+      "eligibility": "10+2 with Mathematics",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Emerging Technologies",
+      "slug": "bsc-cs-aimlds",
+      "title": "B.Sc. CS (AI, ML & DS)*",
+      "tagline": "Specialized curriculum focusing on AI and Machine Learning.",
+      "image": "/static/images/ug-ai.jpg",
+      "description": "This programme focuses on AI, machine learning, and data science integrated with our patented Design Thinking framework. It prepares students for next-gen roles in tech giants.",
+      "metaDescription": "B.Sc CS in AI, ML & Data Science at SNSRCAS. Design Thinking based specialized tech education.",
+      "syllabus": [
+        "Machine Learning",
+        "Deep Learning",
+        "Data Science",
+        "Python for AI",
+        "Natural Language Processing"
+      ],
+      "careers": [
+        {
+          "name": "Data Scientist",
+          "desc": "Architect predictive models for complex problems."
+        },
+        {
+          "name": "AI Engineer",
+          "desc": "Develop intelligent autonomous systems."
+        }
+      ],
+      "eligibility": "10+2 with Math/CS",
+      "duration": "3 years",
+      "accreditation": "*Subject to approval"
+    },
+    {
+      "group": "Computing & IT",
+      "slug": "bsc-cs-cyber-security",
+      "title": "B.Sc. CS (Cyber Security)",
+      "tagline": "Become a guardian of the digital world.",
+      "image": "/static/images/ug-cyber.jpg",
+      "description": "Deep dive into network security, ethical hacking, and digital forensics. Learn with hands-on labs at SNSRCAS Innovation Hub.",
+      "metaDescription": "B.Sc Cyber Security at SNSRCAS. Ethical Hacking, Network Security, and Forensics.",
+      "syllabus": [
+        "Ethical Hacking",
+        "Network Security",
+        "Digital Forensics",
+        "Cryptography",
+        "Cyber Laws"
+      ],
+      "careers": [
+        {
+          "name": "Cyber Security Analyst",
+          "desc": "Protect digital assets from global threats."
+        },
+        {
+          "name": "Ethical Hacker",
+          "desc": "Identify and fix software vulnerabilities."
+        }
+      ],
+      "eligibility": "10+2 with Math/CS",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Computing & IT",
+      "slug": "bsc-cs-data-analytics",
+      "title": "B.Sc. CS (Data Analytics)",
+      "tagline": "Extracting wisdom from vast digital information.",
+      "image": "/static/images/ug-data.jpg",
+      "description": "Focuses on big data, statistics, and visualization using Design Thinking to solve business problems.",
+      "metaDescription": "B.Sc Data Analytics at SNSRCAS. Big Data, Statistics, and Business Intelligence.",
+      "syllabus": [
+        "Statistical Methods",
+        "Big Data Analytics",
+        "Data Visualization",
+        "R Programming",
+        "Predictive Analytics"
+      ],
+      "careers": [
+        {
+          "name": "Data Analyst",
+          "desc": "Help businesses make data-driven decisions."
+        },
+        {
+          "name": "Business Intelligence Lead",
+          "desc": "Architect data strategy for corporates."
+        }
+      ],
+      "eligibility": "10+2 with Math/CS",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Computing & IT",
+      "slug": "bsc-cs-visualisation",
+      "title": "B.Sc. CS (Visualisation)",
+      "tagline": "The art of data storytelling and interactive design.",
+      "image": "/static/images/ug-viz.jpg",
+      "description": "Combining computer science with creative visualization techniques to present complex data meaningfully.",
+      "metaDescription": "B.Sc Visualisation at SNSRCAS. Learn Data Storytelling, UI/UX, and Graphics Programming.",
+      "syllabus": [
+        "Graphics Programming",
+        "Data Storytelling",
+        "UI/UX Design",
+        "Information Design",
+        "Interactive Media"
+      ],
+      "careers": [
+        {
+          "name": "Data Visualizer",
+          "desc": "Create impactful infographics and dashboards."
+        },
+        {
+          "name": "UI/UX Lead",
+          "desc": "Design seamless digital interfaces."
+        }
+      ],
+      "eligibility": "10+2 with Math/CS",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Emerging Technologies",
+      "slug": "bsc-cs-devops",
+      "title": "B.Sc. CS (DevOps & Cloud)",
+      "tagline": "Bridging software development and IT operations.",
+      "image": "/static/images/ug-devops.jpg",
+      "description": "Learn to manage scalable infrastructure and continuous integration pipelines on leading cloud platforms.",
+      "metaDescription": "B.Sc DevOps & Cloud at SNSRCAS. AWS, Azure, CI/CD, and System Scaling.",
+      "syllabus": [
+        "Cloud Computing",
+        "CI/CD Pipelines",
+        "Docker & Kubernetes",
+        "Infrastructure as Code",
+        "Site Reliability"
+      ],
+      "careers": [
+        {
+          "name": "DevOps Engineer",
+          "desc": "Automate deployment and infrastructure lifecycles."
+        },
+        {
+          "name": "Cloud Architect",
+          "desc": "Design resilient cloud infrastructure."
+        }
+      ],
+      "eligibility": "10+2 with Math/CS",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Emerging Technologies",
+      "slug": "bsc-cs-fullstack",
+      "title": "B.Sc. CS (Full Stack Web Development)",
+      "tagline": "Build end-to-end modern web applications.",
+      "image": "/static/images/ug-fullstack.jpg",
+      "description": "Master both frontend and backend technologies to become a versatile modern web engineer.",
+      "metaDescription": "B.Sc Full Stack Web Development at SNSRCAS. React, Node.js, MongoDB, and System Architecture.",
+      "syllabus": [
+        "Frontend (React/Vue)",
+        "Backend (Node/Python)",
+        "Database Design",
+        "API Development",
+        "Web Security"
+      ],
+      "careers": [
+        {
+          "name": "Full Stack Developer",
+          "desc": "Develop comprehensive web solutions."
+        },
+        {
+          "name": "Product Engineer",
+          "desc": "Lead end-to-end feature development."
+        }
+      ],
+      "eligibility": "10+2 with Math/CS",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Computing & IT",
+      "slug": "bsc-it",
+      "title": "B.Sc. IT (Information Technology)",
+      "tagline": "Empowering digital transformation through technology management.",
+      "image": "/static/images/ug-it.jpg",
+      "description": "Focuses on the application of technology to business processes, information systems, and networking.",
+      "metaDescription": "B.Sc Information Technology at SNSRCAS. Network Admin, IT Support, and Software Services.",
+      "syllabus": [
+        "IT Service Management",
+        "Network Administration",
+        "Digital Business",
+        "Software Quality",
+        "E-Commerce"
+      ],
+      "careers": [
+        {
+          "name": "IT Manager",
+          "desc": "Strategize technology integration for businesses."
+        },
+        {
+          "name": "Network Engineer",
+          "desc": "Maintain secure company-wide networks."
+        }
+      ],
+      "eligibility": "10+2 with Math/CS",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Management & Commerce",
+      "slug": "bba-general",
+      "title": "BBA (General)",
+      "tagline": "Nurturing the next generation of business leaders.",
+      "image": "/static/images/ug-bba.jpg",
+      "description": "A comprehensive foundation in business principles using Design Thinking for organizational leadership.",
+      "metaDescription": "BBA at SNSRCAS. Strategic Management, HR, and Business Excellence.",
+      "syllabus": [
+        "Principles of Management",
+        "Marketing Strategy",
+        "HR Management",
+        "Business Ethics",
+        "Financial Accounting"
+      ],
+      "careers": [
+        {
+          "name": "Business Development",
+          "desc": "Drive growth and market expansion."
+        },
+        {
+          "name": "HR Executive",
+          "desc": "Manage human capital and culture."
+        }
+      ],
+      "eligibility": "10+2 (Any Stream)",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Management & Commerce",
+      "slug": "bba-ca",
+      "title": "BBA (Computer Applications)",
+      "tagline": "Where business strategy meets technological efficiency.",
+      "image": "/static/images/ug-bbaca.jpg",
+      "description": "Integrating management principles with computer applications to optimize modern business operations.",
+      "metaDescription": "BBA Computer Applications at SNSRCAS. Business Technology, Analytics, and ERP.",
+      "syllabus": [
+        "Management Information Systems",
+        "Business Analytics",
+        "ERP Systems",
+        "Digital Marketing",
+        "E-Business"
+      ],
+      "careers": [
+        {
+          "name": "Operations Manager",
+          "desc": "Optimize business processes through tech."
+        },
+        {
+          "name": "Business Analyst",
+          "desc": "Bridge business needs with tech solutions."
+        }
+      ],
+      "eligibility": "10+2 (Any Stream)",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Management & Commerce",
+      "slug": "bcom-general",
+      "title": "B.Com (General)",
+      "tagline": "Laying the foundation for a career in finance and trade.",
+      "image": "/static/images/ug-bcom.jpg",
+      "description": "Empowering commerce with digital intelligence. Our B.Com programmes include comprehensive training in financial planning, accounting, and digital marketing, preparing students for the evolving global trade landscape through a Design Thinking lens.",
+      "metaDescription": "B.Com General at SNSRCAS. Accounting, Banking, and Finance.",
+      "syllabus": [
+        "Financial Accounting",
+        "Corporate Law",
+        "Auditing",
+        "Cost Accounting",
+        "Income Tax"
+      ],
+      "careers": [
+        {
+          "name": "Accountant",
+          "desc": "Manage financial records and compliance."
+        },
+        {
+          "name": "Banking Professional",
+          "desc": "Lead retail or corporate banking services."
+        }
+      ],
+      "eligibility": "10+2 (Commerce Stream preferred)",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Management & Commerce",
+      "slug": "bcom-ca",
+      "title": "B.Com (Computer Applications)",
+      "tagline": "Modern commerce powered by computing proficiency.",
+      "image": "/static/images/ug-bcomca.jpg",
+      "description": "A blend of traditional commerce and modern computing for streamlined financial management.",
+      "metaDescription": "B.Com Computer Applications at SNSRCAS. Fintech, Digital Accounting, and Tally.",
+      "syllabus": [
+        "Computerised Accounting",
+        "Database for Business",
+        "E-Commerce Law",
+        "Web Tech for Commerce",
+        "Fintech Basics"
+      ],
+      "careers": [
+        {
+          "name": "Financial Analyst",
+          "desc": "Analyze market trends using tech tools."
+        },
+        {
+          "name": "Audit Executive",
+          "desc": "Perform tech-enabled financial audits."
+        }
+      ],
+      "eligibility": "10+2 with Math/Commerce",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Management & Commerce",
+      "slug": "bcom-it",
+      "title": "B.Com (Information Technology)",
+      "tagline": "Designing tech-driven commercial solutions.",
+      "image": "/static/images/ug-bcomit.jpg",
+      "description": "Focuses on IT infrastructure for commerce, security in financial transactions, and digital trade.",
+      "metaDescription": "B.Com Information Technology at SNSRCAS. Digital Commerce, Cyber Finance, and IT Auditing.",
+      "syllabus": [
+        "IT in Business",
+        "Cyber Security for Finance",
+        "Database Admin",
+        "Digital Trade",
+        "Networking for Commerce"
+      ],
+      "careers": [
+        {
+          "name": "Digital Trade Expert",
+          "desc": "Manage global e-commerce operations."
+        },
+        {
+          "name": "Risk Analyst",
+          "desc": "Assess digital financial risks."
+        }
+      ],
+      "eligibility": "10+2 with Math/Commerce",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Management & Commerce",
+      "slug": "bcom-pa",
+      "title": "B.Com (Professional Accounting)",
+      "tagline": "Accelerating your journey towards CA and Professional Finance.",
+      "image": "/static/images/ug-bcompa.jpg",
+      "description": "Intensive curriculum aligned with CA/CMA standards to prepare top-tier auditing professionals.",
+      "metaDescription": "B.Com Professional Accounting at SNSRCAS. Specialized for CA/CMA aspirants.",
+      "syllabus": [
+        "Advanced Accounting",
+        "Taxation Laws",
+        "Management Control",
+        "Strategic Finance",
+        "Audit Standards"
+      ],
+      "careers": [
+        {
+          "name": "Chartered Accountant",
+          "desc": "Provide elite financial and tax advisory."
+        },
+        {
+          "name": "Financial Consultant",
+          "desc": "Strategize corporate fiscal health."
+        }
+      ],
+      "eligibility": "10+2 (Commerce Stream)",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Management & Commerce",
+      "slug": "bcom-digital-marketing",
+      "title": "B.Com (Digital Marketing & Data Mining)",
+      "tagline": "The future of commerce is analytical and digital.",
+      "image": "/static/images/ug-bcomdm.jpg",
+      "description": "Combining marketing strategy with data mining to predict consumer behavior and drive growth.",
+      "metaDescription": "B.Com Digital Marketing at SNSRCAS. SEO, SEM, Data Mining, and Analytics.",
+      "syllabus": [
+        "Digital Marketing",
+        "Consumer Analytics",
+        "Data Mining",
+        "SEO/SEM Strategy",
+        "Social Media Business"
+      ],
+      "careers": [
+        {
+          "name": "Marketing Technologist",
+          "desc": "Apply data science to marketing campaigns."
+        },
+        {
+          "name": "Growth Hacker",
+          "desc": "Drive exponential digital user growth."
+        }
+      ],
+      "eligibility": "10+2 (Any Stream)",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Applied Sciences",
+      "slug": "bsc-psychology",
+      "title": "B.Sc. Psychology",
+      "tagline": "Understanding minds to empower lives.",
+      "image": "/static/images/ug-psychology.jpg",
+      "description": "Understanding minds to empower lives. Our B.Sc. Psychology programme covers mental health, clinical psychology, and counseling techniques, leveraging Design Thinking for empathetic problem-solving and deep research insights.",
+      "metaDescription": "B.Sc Psychology at SNSRCAS. Clinical Psychology, Counseling, and Behavioral Science.",
+      "syllabus": [
+        "General Psychology",
+        "Developmental Psych",
+        "Clinical Psychology",
+        "Counseling Methods",
+        "Research Statistics"
+      ],
+      "careers": [
+        {
+          "name": "Counselor",
+          "desc": "Provide mental health and career guidance."
+        },
+        {
+          "name": "HR Specialist",
+          "desc": "Apply behavioral science to organizational health."
+        }
+      ],
+      "eligibility": "10+2 (Any Stream)",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Applied Sciences",
+      "slug": "bsc-fashion",
+      "title": "B.Sc. Costume Design and Fashion",
+      "tagline": "Where creativity meets craftsmanship in the apparel industry.",
+      "image": "/static/images/ug-fashion.jpg",
+      "description": "Focuses on apparel design, textile science, and fashion marketing with a strong creative focus.",
+      "metaDescription": "B.Sc Fashion at SNSRCAS. Apparel Design, Textiles, and Fashion Merchandizing.",
+      "syllabus": [
+        "Pattern Making",
+        "Fashion Illustration",
+        "Textile Science",
+        "Apparel Construction",
+        "Fashion Merchandizing"
+      ],
+      "careers": [
+        {
+          "name": "Fashion Designer",
+          "desc": "Lead creative vision for apparel brands."
+        },
+        {
+          "name": "Visual Merchandizer",
+          "desc": "Design compelling retail experiences."
+        }
+      ],
+      "eligibility": "10+2 (Any Stream)",
+      "duration": "3 years",
+      "accreditation": "Bharathiar University"
+    },
+    {
+      "group": "Emerging Technologies",
+      "slug": "bsc-cs-agentic-ai",
+      "title": "B.Sc. CS (Agentic AI)*",
+      "tagline": "Building autonomous agents for the next industrial revolution.",
+      "image": "/static/images/ug-agentic.jpg",
+      "description": "Pioneering curriculum in autonomous agents, multi-agent systems, and specialized AI frameworks.",
+      "metaDescription": "B.Sc Agentic AI at SNSRCAS. Autonomous Agents, AI Safety, and System Orchestration.",
+      "syllabus": [
+        "Autonomous Systems",
+        "Reinforcement Learning",
+        "Multi-Agent Systems",
+        "AI System Safety",
+        "Agent Architectures"
+      ],
+      "careers": [
+        {
+          "name": "Agentic AI Engineer",
+          "desc": "Design systems that take proactive actions."
+        },
+        {
+          "name": "AI Orchestration Lead",
+          "desc": "Manage swarms of autonomous agents."
+        }
+      ],
+      "eligibility": "10+2 with Math/CS",
+      "duration": "3 years",
+      "accreditation": "*Subject to approval"
+    },
+    {
+      "group": "Emerging Technologies",
+      "slug": "bsc-cs-genai",
+      "title": "B.Sc. CS (Generative AI)*",
+      "tagline": "Harnessing the power of creative artificial intelligence.",
+      "image": "/static/images/ug-genai.jpg",
+      "description": "Focuses on LLMs, Diffusion Models, and AI-powered content generation for the modern economy.",
+      "metaDescription": "B.Sc Generative AI at SNSRCAS. LLMs, Image Synthesis, and Prompt Engineering.",
+      "syllabus": [
+        "Transformer Models",
+        "Diffusion Systems",
+        "Prompt Engineering",
+        "AI Ethics in Content",
+        "Fine-tuning LLMs"
+      ],
+      "careers": [
+        {
+          "name": "Generative AI Specialist",
+          "desc": "Build and refine large-scale creative models."
+        },
+        {
+          "name": "Prompt Architect",
+          "desc": "Optimize human-AI interaction for enterprises."
+        }
+      ],
+      "eligibility": "10+2 with Math/CS",
+      "duration": "3 years",
+      "accreditation": "*Subject to approval"
     }
   ],
   "pg": [
     {
       "slug": "msc-computer-science",
       "title": "M.Sc Computer Science",
-      "tagline": "Deep dive into algorithms, AI, and research.",
+      "tagline": "Advancing the frontiers of research and intelligent computing systems.",
       "image": "/static/images/pg-cs.jpg",
-      "description": "A two‑year postgraduate programme emphasising research and advanced topics such as machine learning, distributed systems and high‑performance computing.",
+      "description": "Deep dive into AI, distributed systems, and computational theory with R&D focus.",
+      "metaDescription": "M.Sc Computer Science at SNSRCAS. Focus on research and advanced AI.",
       "syllabus": [
-        "Advanced Data Structures",
-        "Machine Learning",
-        "Cloud Computing",
-        "Research Methodology",
-        "Elective Specialisations",
-        "Dissertation Project"
+        "Deep Learning",
+        "Distributed Systems",
+        "Research Methods",
+        "Computer Vision",
+        "NLP"
       ],
       "careers": [
-        { "name": "Data Scientist", "desc": "Design models and analyse large datasets." },
-        { "name": "Research Analyst", "desc": "Work on cutting‑edge computing research." },
-        { "name": "AI/ML Engineer", "desc": "Build intelligent applications and systems." },
-        { "name": "Cloud Architect", "desc": "Design cloud‑native solutions." },
-        { "name": "Government Jobs", "desc": "Opportunities in defence and public sector IT." },
-        { "name": "PhD", "desc": "Proceed to doctoral studies in premier institutes." }
+        {
+          "name": "Data Scientist",
+          "desc": "Lead data strategy for global tech."
+        }
       ],
-      "eligibility": "Bachelor's degree in CS or related field.",
-      "duration": "2 years (4 semesters)",
-      "accreditation": "Affiliated to Bharathiar University."
+      "eligibility": "Bachelor's degree in CS/IT",
+      "duration": "2 years",
+      "accreditation": "Bharathiar University"
     }
   ],
   "mphil": [
     {
       "slug": "mphil-computer-science",
       "title": "M.Phil Computer Science",
-      "tagline": "Advanced research programme focusing on AI, Data Science, and Computational Research.",
+      "tagline": "Advanced research program focusing on AI, Data Science, and Computational Research.",
       "image": "/static/images/mphil-cs.jpg",
-      "description": "Prepares students for PhD and academic careers.",
-      "syllabus": ["Research Methods", "Thesis Work"],
-      "careers": [
-        { "name": "Academic Researcher", "desc": "Pursue research projects in universities." },
-        { "name": "Ph.D. Candidate", "desc": "Continue towards doctoral studies." }
+      "description": "Rigorous training in research methodologies for AI and Data Science. Bridge to doctoral studies.",
+      "metaDescription": "M.Phil CS at SNSRCAS. Advanced research in intelligent systems.",
+      "syllabus": [
+        "Research Methods",
+        "AI Specialization",
+        "Thesis Work"
       ],
-      "eligibility": "Master's degree in related discipline.",
-      "duration": "1–2 years (as per university regulations)",
-      "accreditation": "Recognised research centre of Bharathiar University."
-    },
-    {
-      "slug": "mphil-management",
-      "title": "M.Phil Management",
-      "tagline": "In-depth studies in organisational behaviour and strategy.",
-      "image": "/static/images/mphil-management.jpg",
-      "description": "Advanced research programme focusing on management theory and applied projects.",
-      "syllabus": ["Research Methods", "Thesis Work"],
       "careers": [
-        { "name": "Management Researcher", "desc": "Conduct academic or industry research." }
+        {
+          "name": "Academic Researcher",
+          "desc": "Lead scholarly innovation projects."
+        }
       ],
-      "eligibility": "MBA or equivalent.",
-      "duration": "1–2 years",
-      "accreditation": "Recognised research centre of Bharathiar University."
-    },
-    {
-      "slug": "mphil-commerce",
-      "title": "M.Phil Commerce",
-      "tagline": "Advanced research programme focusing on finance and accounting.",
-      "image": "/static/images/mphil-commerce.jpg",
-      "description": "Programme designed for research in commerce and allied areas.",
-      "syllabus": ["Research Methods", "Thesis Work"],
-      "careers": [
-        { "name": "Commerce Researcher", "desc": "Work on quantitative finance studies." }
-      ],
-      "eligibility": "M.Com or equivalent.",
-      "duration": "1–2 years",
-      "accreditation": "Recognised research centre of Bharathiar University."
-    },
-    {
-      "slug": "mphil-tamil",
-      "title": "M.Phil Tamil",
-      "tagline": "Advanced research programme focusing on Tamil literature and linguistics.",
-      "image": "/static/images/mphil-tamil.jpg",
-      "description": "Prepares scholars for academic careers in Tamil studies.",
-      "syllabus": ["Research Methods", "Thesis Work"],
-      "careers": [
-        { "name": "Language Researcher", "desc": "Work in academia or cultural organisations." }
-      ],
-      "eligibility": "MA Tamil or equivalent.",
-      "duration": "1–2 years",
-      "accreditation": "Recognised research centre of Bharathiar University."
-    },
-    {
-      "slug": "mphil-english",
-      "title": "M.Phil English",
-      "tagline": "Advanced research programme focusing on English literature and linguistics.",
-      "image": "/static/images/mphil-english.jpg",
-      "description": "Prepares scholars for doctoral studies and academic teaching.",
-      "syllabus": ["Research Methods", "Thesis Work"],
-      "careers": [
-        { "name": "Literary Researcher", "desc": "Contribute to literary criticism and scholarship." }
-      ],
-      "eligibility": "MA English or equivalent.",
-      "duration": "1–2 years",
-      "accreditation": "Recognised research centre of Bharathiar University."
-    },
-    {
-      "slug": "mphil-library-science",
-      "title": "M.Phil Library Science",
-      "tagline": "Advanced research programme focusing on information science and libraries.",
-      "image": "/static/images/mphil-library.jpg",
-      "description": "Equips students for research and leadership roles in library and information sectors.",
-      "syllabus": ["Research Methods", "Thesis Work"],
-      "careers": [
-        { "name": "Information Scientist", "desc": "Work in archives, libraries, and information centres." }
-      ],
-      "eligibility": "MLIS or equivalent.",
-      "duration": "1–2 years",
-      "accreditation": "Recognised research centre of Bharathiar University."
+      "eligibility": "Master's degree in CS",
+      "duration": "1-2 years",
+      "accreditation": "Bharathiar University"
     }
   ]
 }
