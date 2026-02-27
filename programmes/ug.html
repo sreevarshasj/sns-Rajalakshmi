@@ -49,16 +49,11 @@
 
     <main>
         <!-- Hero Section -->
-        <section class="hero-gradient py-24 text-white relative overflow-hidden">
-            <div class="absolute inset-0 opacity-10">
-                <div
-                    class="absolute top-0 left-0 w-64 h-64 bg-[#B0CB1F] rounded-full filter blur-3xl -translate-x-1/2 -translate-y-1/2">
-                </div>
-                <div
-                    class="absolute bottom-0 right-0 w-96 h-96 bg-[#B0CB1F] rounded-full filter blur-3xl translate-x-1/2 translate-y-1/2">
-                </div>
+        <section class="gradient-bg py-24 text-white relative overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="/static/images/hero.png" alt="Programmes Hero" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30"></div>
             </div>
-
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
                 <h1 class="text-5xl lg:text-7xl font-extrabold mb-6">Undergraduate <span
                         class="text-[#B0CB1F]">Programmes</span></h1>
@@ -84,34 +79,40 @@
                             <h2 class="text-3xl font-bold text-gray-900">Management & Commerce</h2>
                         </div>
                         <ul class="space-y-4">
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> BBA
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bba.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> BBA
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> BBA (Computer Application)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bba-ca.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> BBA (Computer Application)
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Com.
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bcom.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Com.
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Com. (Computer Application)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bcom-ca.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Com. (Computer Application)
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Com. (Information Technology)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bcom-it.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Com. (Information Technology)
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Com. Digital Marketing & Data
-                                Mining
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bcom-dm.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Com. Digital Marketing & Data Mining
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Com. (Professional Accounting)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bcom-pa.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Com. (Professional Accounting)
+                                </a>
                             </li>
                         </ul>
                     </div>
@@ -126,35 +127,40 @@
                             <h2 class="text-3xl font-bold text-gray-900">Computing & IT</h2>
                         </div>
                         <ul class="space-y-4">
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> BCA
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bca.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> BCA
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. (Computer Science)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cs.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. (Computer Science)
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. (Information Technology)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-it.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. (Information Technology)
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (Artificial
-                                Intelligence and Data Science)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cs-ai-ds.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (Artificial Intelligence and Data Science)
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS with Cyber Security
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cs-cyber.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS with Cyber Security
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS with Data Analytics
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cs-data-analytics.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS with Data Analytics
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (Data Science &
-                                Visualisation)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cs-dsv.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (Data Science & Visualisation)
+                                </a>
                             </li>
                         </ul>
                     </div>
@@ -169,26 +175,30 @@
                             <h2 class="text-3xl font-bold text-gray-900">Emerging Technologies</h2>
                         </div>
                         <ul class="space-y-4">
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (AI, ML & DS)*
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cs-ai-ml-ds.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (AI, ML & DS)*
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (Agentic AI)*
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cs-agentic-ai.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (Agentic AI)*
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (Generative AI)*
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cs-gen-ai.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (Generative AI)*
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (DevOps & Cloud)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cs-devops-cloud.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (DevOps & Cloud)
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (Full Stack Web
-                                Development)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cs-full-stack.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. CS (Full Stack Web Development)
+                                </a>
                             </li>
                         </ul>
                     </div>
@@ -203,14 +213,15 @@
                             <h2 class="text-3xl font-bold text-gray-900">Applied Sciences</h2>
                         </div>
                         <ul class="space-y-4">
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. (Costume Design and
-                                Fashion)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-cdf.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. (Costume Design and Fashion)
+                                </a>
                             </li>
-                            <li
-                                class="flex items-center text-gray-700 hover:text-[#B0CB1F] cursor-pointer transition p-2 rounded-lg hover:bg-green-50">
-                                <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. (Psychology)
+                            <li class="p-2 rounded-lg hover:bg-green-50 transition group object-contain">
+                                <a href="/programmes/ug/bsc-psychology.html" class="flex items-center text-gray-700 group-hover:text-[#B0CB1F] cursor-pointer w-full">
+                                    <i class="fas fa-check-circle mr-3 text-[#B0CB1F]"></i> B.Sc. (Psychology)
+                                </a>
                             </li>
                         </ul>
                         <div class="mt-8 pt-6 border-t border-dotted">
