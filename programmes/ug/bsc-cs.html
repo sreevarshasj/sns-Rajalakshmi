@@ -60,14 +60,10 @@
 
     <main>
         <!-- Hero Section -->
-        <section class="hero-gradient pt-32 pb-24 text-white relative overflow-hidden">
-            <div class="absolute inset-0 opacity-10">
-                <div
-                    class="absolute top-0 left-0 w-64 h-64 bg-[#B0CB1F] rounded-full filter blur-3xl -translate-x-1/2 -translate-y-1/2">
-                </div>
-                <div
-                    class="absolute bottom-0 right-0 w-96 h-96 bg-[#B0CB1F] rounded-full filter blur-3xl translate-x-1/2 translate-y-1/2">
-                </div>
+        <section class="pt-32 pb-24 text-white relative overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="/static/images/hero.png" alt="B.Sc. (Computer Science) Hero" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30"></div>
             </div>
 
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -145,16 +141,21 @@
                                 </span>
                                 <h2 class="text-3xl font-bold text-gray-900">Program Overview</h2>
                             </div>
-                            <div class="prose max-w-none text-gray-600 space-y-4 text-lg">
-                                <p>
-                                    The <strong>B.Sc. (Computer Science)</strong> program at Dr. SNS Rajalakshmi College of Arts and Science is meticulously designed to provide students with a comprehensive understanding of core concepts while integrating modern industry practices.
-                                </p>
-                                <p>
-                                    Every student appreciates that their undergraduate years are a crucial time of intellectual growth, skill discovery, and professional learning. Our curriculum is inquiry and practical-based, with a strong focus on developing real-world analytical and problem-solving skills.
-                                </p>
-                                <p>
-                                    Great emphasis is placed on developing employable skills so that each student is given a "head start" in their career. The wonderful world of hands-on projects, industry internships, case studies, and corporate interactions within our vibrant campus environment stimulates students' innovation capabilities.
-                                </p>
+                            <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+                                <div class="prose max-w-none text-gray-600 space-y-4 text-lg">
+                                    <p>
+                                        The <strong>B.Sc. (Computer Science)</strong> program at Dr. SNS Rajalakshmi College of Arts and Science is meticulously designed to provide students with a comprehensive understanding of core concepts while integrating modern industry practices.
+                                    </p>
+                                    <p>
+                                        Every student appreciates that their undergraduate years are a crucial time of intellectual growth, skill discovery, and professional learning. Our curriculum is inquiry and practical-based, with a strong focus on developing real-world analytical and problem-solving skills.
+                                    </p>
+                                    <p>
+                                        Great emphasis is placed on developing employable skills so that each student is given a "head start" in their career. The wonderful world of hands-on projects, industry internships, case studies, and corporate interactions within our vibrant campus environment stimulates students' innovation capabilities.
+                                    </p>
+                                </div>
+                                <div class="relative rounded-3xl overflow-hidden shadow-lg border border-gray-100 group h-full min-h-[250px]">
+                                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Students in Classroom" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                                </div>
                             </div>
                         </div>
 
@@ -191,6 +192,35 @@
                                     </div>
                                 </li>
                             </ul>
+                        </div>
+                        
+                        <!-- Career Opportunities -->
+                        <div class="bg-[#f8fafc] rounded-3xl p-8 shadow-sm border border-gray-100 mt-12">
+                            <div class="flex items-center space-x-3 mb-6">
+                                <span class="w-10 h-10 rounded-full branding-bg/10 flex items-center justify-center branding-text">
+                                    <i class="fas fa-rocket"></i>
+                                </span>
+                                <h2 class="text-2xl font-bold text-gray-900">Career Opportunities</h2>
+                            </div>
+                            <p class="text-gray-600 mb-6">Graduates of the <strong>B.Sc. (Computer Science)</strong> program are highly sought after by top-tier companies. Our dedicated placement cell ensures robust industry connections, preparing students for diverse and dynamic roles such as:</p>
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div class="flex items-center space-x-3 bg-white p-4 rounded-xl shadow-sm border border-gray-50">
+                                    <i class="fas fa-chart-line branding-text"></i>
+                                    <span class="font-medium text-gray-800">Industry Analyst & Consultant</span>
+                                </div>
+                                <div class="flex items-center space-x-3 bg-white p-4 rounded-xl shadow-sm border border-gray-50">
+                                    <i class="fas fa-laptop-code branding-text"></i>
+                                    <span class="font-medium text-gray-800">Technical Specialist</span>
+                                </div>
+                                <div class="flex items-center space-x-3 bg-white p-4 rounded-xl shadow-sm border border-gray-50">
+                                    <i class="fas fa-project-diagram branding-text"></i>
+                                    <span class="font-medium text-gray-800">Project & Team Leader</span>
+                                </div>
+                                <div class="flex items-center space-x-3 bg-white p-4 rounded-xl shadow-sm border border-gray-50">
+                                    <i class="fas fa-lightbulb branding-text"></i>
+                                    <span class="font-medium text-gray-800">Innovator / Entrepreneur</span>
+                                </div>
+                            </div>
                         </div>
 
                     </div>

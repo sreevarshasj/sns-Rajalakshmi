@@ -37,44 +37,86 @@
     <app-header></app-header>
 
     <main>
-        <section class="gradient-bg py-24 text-white relative overflow-hidden">
+        <section class="pt-32 pb-24 text-white relative overflow-hidden">
             <div class="absolute inset-0 z-0">
                 <img src="/static/images/hero.png" alt="Programmes Hero" class="w-full h-full object-cover">
                 <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30"></div>
             </div>
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-                <h1 class="text-5xl lg:text-7xl font-extrabold mb-6">Research <span class="text-[#B0CB1F]">M.Phil</span></h1>
-                <p class="text-xl max-w-2xl mx-auto opacity-90">Driving innovation through structured research and academic inquiry.</p>
+                <h1 class="text-5xl lg:text-7xl font-extrabold mb-6">Research <span class="text-[#B0CB1F]">M.Phil</span>
+                </h1>
+                <p class="text-xl max-w-2xl mx-auto opacity-90">Driving innovation through structured research and
+                    academic inquiry.</p>
             </div>
         </section>
 
         <section class="py-20">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex items-center space-x-4">
-                        <i class="fas fa-flask text-3xl text-[#B0CB1F]"></i>
-                        <span class="text-xl font-bold">M.Phil. (Computer Science)</span>
-                    </div>
-                    <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex items-center space-x-4">
-                        <i class="fas fa-briefcase text-3xl text-[#B0CB1F]"></i>
-                        <span class="text-xl font-bold">M.Phil. (Management)</span>
-                    </div>
-                    <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex items-center space-x-4">
-                        <i class="fas fa-coins text-3xl text-[#B0CB1F]"></i>
-                        <span class="text-xl font-bold">M.Phil. (Commerce)</span>
-                    </div>
-                    <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex items-center space-x-4">
-                        <i class="fas fa-language text-3xl text-[#B0CB1F]"></i>
-                        <span class="text-xl font-bold">M.Phil. (Tamil)</span>
-                    </div>
-                    <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex items-center space-x-4">
-                        <i class="fas fa-pen-nib text-3xl text-[#B0CB1F]"></i>
-                        <span class="text-xl font-bold">M.Phil. (English)</span>
-                    </div>
-                    <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex items-center space-x-4">
-                        <i class="fas fa-book-reader text-3xl text-[#B0CB1F]"></i>
-                        <span class="text-xl font-bold">M.Phil. (Library Science)</span>
-                    </div>
+                    <!-- M.Phil CS -->
+                    <a href="/programmes/research/mphil-cs.html"
+                        class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex flex-col hover:shadow-2xl transition duration-300">
+                        <div class="flex items-center space-x-4 mb-3">
+                            <i class="fas fa-flask text-3xl text-[#B0CB1F]"></i>
+                            <span class="text-xl font-bold text-gray-900">M.Phil. (Computer Science)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Advanced research methodologies in computer science and
+                            technology.</p>
+                    </a>
+
+                    <!-- M.Phil Management -->
+                    <a href="/programmes/research/mphil-management.html"
+                        class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex flex-col hover:shadow-2xl transition duration-300">
+                        <div class="flex items-center space-x-4 mb-3">
+                            <i class="fas fa-briefcase text-3xl text-[#B0CB1F]"></i>
+                            <span class="text-xl font-bold text-gray-900">M.Phil. (Management)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">In-depth research into management principles and business
+                            strategies.</p>
+                    </a>
+
+                    <!-- M.Phil Commerce -->
+                    <a href="/programmes/research/mphil-commerce.html"
+                        class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex flex-col hover:shadow-2xl transition duration-300">
+                        <div class="flex items-center space-x-4 mb-3">
+                            <i class="fas fa-coins text-3xl text-[#B0CB1F]"></i>
+                            <span class="text-xl font-bold text-gray-900">M.Phil. (Commerce)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Advanced studies in financial markets, trade, and commerce.</p>
+                    </a>
+
+                    <!-- M.Phil Tamil -->
+                    <a href="/programmes/research/mphil-tamil.html"
+                        class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex flex-col hover:shadow-2xl transition duration-300">
+                        <div class="flex items-center space-x-4 mb-3">
+                            <i class="fas fa-language text-3xl text-[#B0CB1F]"></i>
+                            <span class="text-xl font-bold text-gray-900">M.Phil. (Tamil)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Comprehensive research in Classical and Modern Tamil
+                            literature.</p>
+                    </a>
+
+                    <!-- M.Phil English -->
+                    <a href="/programmes/research/mphil-english.html"
+                        class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex flex-col hover:shadow-2xl transition duration-300">
+                        <div class="flex items-center space-x-4 mb-3">
+                            <i class="fas fa-pen-nib text-3xl text-[#B0CB1F]"></i>
+                            <span class="text-xl font-bold text-gray-900">M.Phil. (English)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Exploration of English literary theories, criticism, and
+                            linguistics.</p>
+                    </a>
+
+                    <!-- M.Phil Library Science -->
+                    <a href="/programmes/research/mphil-library-science.html"
+                        class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 flex flex-col hover:shadow-2xl transition duration-300">
+                        <div class="flex items-center space-x-4 mb-3">
+                            <i class="fas fa-book-reader text-3xl text-[#B0CB1F]"></i>
+                            <span class="text-xl font-bold text-gray-900">M.Phil. (Library Science)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Research focusing on modern information systems and library
+                            management.</p>
+                    </a>
                 </div>
             </div>
         </section>
